@@ -5,29 +5,37 @@
 <title>Northside Bakery, Christmas Eve story</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..700,50&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
 <style>
-  /* 1080 x 1920 Instagram story. Items, prices and photos come from the Christmas Order
+  /* 1080 x 1920 Instagram story. Items, prices and both photos come from the Christmas Order
      category of the Square store (northsidebakerybrooklyn.square.site), December 2026. */
   :root { --red:#9A1B1F; --deep:#741417; --cream:#F3E6CF; --paper:#FBF6EC; --ink:#2B1D1E; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { width:1080px; height:1920px; background:var(--cream); color:var(--ink); font-family:"EB Garamond",serif; overflow:hidden; position:relative; }
   .d { position:absolute; opacity:.9; } .d img { width:100%; display:block; }
-  .top { position:absolute; top:185px; left:0; right:0; text-align:center; }
-  .logo { width:220px; }
+  .top { position:absolute; top:190px; left:0; right:0; text-align:center; }
+  .logo { width:210px; }
   h1 { font-family:"Fraunces",serif; font-variation-settings:"SOFT" 50; font-weight:600; color:var(--red);
-       font-size:108px; line-height:.95; letter-spacing:-.02em; margin-top:8px; }
+       font-size:112px; line-height:.95; letter-spacing:-.02em; margin-top:6px; }
   h1 em { font-style:italic; font-weight:500; }
   .when { font-variant:small-caps; text-transform:lowercase; letter-spacing:.13em; font-weight:600; font-size:29px; margin-top:16px; }
   .when i { font-variant:normal; text-transform:none; letter-spacing:0; font-style:italic; font-weight:400; color:var(--red); font-size:32px; }
-  .grid { position:absolute; top:560px; left:44px; right:44px; display:grid; grid-template-columns:repeat(4,1fr); gap:16px 18px; }
-  .item { background:var(--paper); border-radius:14px; overflow:hidden; box-shadow:0 6px 16px rgba(43,29,30,.13); }
-  .item img { width:100%; height:150px; object-fit:cover; display:block; }
-  .item .t { padding:9px 11px 10px; }
-  .item .n { font-size:22px; line-height:1.08; height:50px; }
-  .item .pl { font-style:italic; color:var(--red); font-size:19px; line-height:1.1; margin-top:3px; height:21px; white-space:nowrap; overflow:hidden; }
-  .item .p { font-family:"Fraunces",serif; font-weight:600; color:var(--deep); font-size:23px; margin-top:4px; font-variant-numeric:lining-nums; }
-  .plus { position:absolute; top:1428px; left:0; right:0; text-align:center; font-size:27px; font-style:italic; }
-  .plus b { font-style:normal; font-weight:600; color:var(--deep); }
-  .band { position:absolute; left:0; right:0; top:1482px; background:var(--red); color:var(--cream); text-align:center; padding:24px 50px 28px; }
+
+  .photos { position:absolute; top:548px; left:110px; right:110px; display:flex; gap:40px; }
+  .photos figure { flex:1; }
+  .photos .frame { height:400px; border-radius:200px 200px 12px 12px; overflow:hidden; border:6px solid var(--paper); box-shadow:0 12px 28px rgba(43,29,30,.2); }
+  .photos img { width:100%; height:100%; object-fit:cover; display:block; }
+  .photos figcaption { text-align:center; font-style:italic; color:var(--red); font-size:24px; margin-top:10px; }
+
+  .menu { position:absolute; top:1022px; left:70px; right:70px; display:grid; grid-template-columns:1fr 1fr; gap:0 60px; }
+  section + section { margin-top:22px; }
+  h2 { font-family:"Fraunces",serif; font-style:italic; font-weight:500; color:var(--red); font-size:36px; line-height:1; }
+  h2 small { font-family:"EB Garamond",serif; font-size:22px; margin-left:8px; color:var(--red); opacity:.85; }
+  ul { list-style:none; margin-top:8px; }
+  li { display:flex; align-items:baseline; font-size:24.5px; line-height:1.15; padding:4px 0; }
+  li .n { flex:0 1 auto; }
+  li .dots { flex:1 1 12px; min-width:12px; border-bottom:2px dotted rgba(154,27,31,.4); margin:0 8px; transform:translateY(-5px); }
+  li .p { flex:none; color:var(--deep); font-weight:600; font-variant-numeric:lining-nums; }
+
+  .band { position:absolute; left:0; right:0; top:1478px; background:var(--red); color:var(--cream); text-align:center; padding:24px 50px 28px; }
   .band .smac { font-family:"Fraunces",serif; font-style:italic; font-weight:500; font-size:28px; margin-bottom:6px; }
   .band .cta { font-family:"Fraunces",serif; font-weight:600; font-size:44px; letter-spacing:-.01em; line-height:1.1; }
   .band .url { font-size:31px; margin-top:4px; }
@@ -37,8 +45,6 @@
 <body>
   <div class="d" style="top:115px;left:-45px;width:220px;transform:rotate(-14deg)"><img src="../images/doodles/makowiec.svg" alt=""></div>
   <div class="d" style="top:140px;right:-30px;width:190px;transform:rotate(12deg)"><img src="../images/doodles/wheat.svg" alt=""></div>
-  <div class="d" style="top:400px;left:-10px;width:140px;transform:rotate(8deg)"><img src="../images/doodles/pierogi.svg" alt=""></div>
-  <div class="d" style="top:385px;right:0;width:150px;transform:rotate(-6deg)"><img src="../images/doodles/pierozek-character.svg" alt=""></div>
 
   <div class="top">
     <img class="logo" src="../images/logo/logo-red.png" alt="Northside Bakery, est. 1992">
@@ -46,22 +52,55 @@
     <p class="when"><i>Wigilia</i> · order by Saturday, Dec 19 · pick up Dec 24</p>
   </div>
 
-  <div class="grid">
-    <div class="item"><img src="photos/barszcz.jpg" alt=""><div class="t"><p class="n">Clear red beet soup</p><p class="pl">Barszcz czerwony</p><p class="p">$6.50–$12.75</p></div></div>
-    <div class="item"><img src="photos/mushroom-soup.jpg" alt=""><div class="t"><p class="n">Wild mushroom soup</p><p class="pl">Zupa grzybowa</p><p class="p">$8.75–$17.25</p></div></div>
-    <div class="item"><img src="photos/mushroom-dumplings.jpg" alt=""><div class="t"><p class="n">Wild mushroom dumplings, 12</p><p class="pl">Frozen</p><p class="p">$22.50</p></div></div>
-    <div class="item"><img src="photos/pierogi-sauerkraut.jpg" alt=""><div class="t"><p class="n">Sauerkraut &amp; mushroom pierogi, 10</p><p class="pl">Z kapustą i grzybami</p><p class="p">$19.50</p></div></div>
-    <div class="item"><img src="photos/pierogi-ruskie.jpg" alt=""><div class="t"><p class="n">Cheese &amp; potato pierogi, 10</p><p class="pl">Pierogi ruskie</p><p class="p">$19.50</p></div></div>
-    <div class="item"><img src="photos/sauerkraut-mushrooms.jpg" alt=""><div class="t"><p class="n">Sauerkraut with wild mushrooms</p><p class="pl">Kapusta z grzybami</p><p class="p">$12.00–$23.75</p></div></div>
-    <div class="item"><img src="photos/golabki-buckwheat.jpg" alt=""><div class="t"><p class="n">Buckwheat &amp; mushroom cabbage roll</p><p class="pl">Gołąbek</p><p class="p">$7.00</p></div></div>
-    <div class="item"><img src="photos/krokiety.jpg" alt=""><div class="t"><p class="n">Sauerkraut &amp; mushroom croquette</p><p class="pl">Krokiet</p><p class="p">$7.00</p></div></div>
-    <div class="item"><img src="photos/fish-greek.jpg" alt=""><div class="t"><p class="n">Fish under vegetables &amp; tomato, 2 lb</p><p class="pl">Ryba po grecku</p><p class="p">$25.00</p></div></div>
-    <div class="item"><img src="photos/mushroom-gravy.jpg" alt=""><div class="t"><p class="n">Wild mushroom gravy, 16 oz</p><p class="pl">Sos grzybowy</p><p class="p">$8.75</p></div></div>
-    <div class="item"><img src="photos/poppy-seed-paste.jpg" alt=""><div class="t"><p class="n">Poppy seed paste, 16 oz</p><p class="pl">Masa makowa</p><p class="p">$8.50</p></div></div>
-    <div class="item"><img src="photos/gingerbread-box.jpg" alt=""><div class="t"><p class="n">Gingerbread cookie box</p><p class="pl">Pierniki</p><p class="p">$35–$150</p></div></div>
+  <div class="photos">
+    <figure><div class="frame"><img src="photos/pierogi-tray.jpg" alt="Handmade pierogi on a floured tray"></div><figcaption>Pierogi, pinched by hand</figcaption></figure>
+    <figure><div class="frame"><img src="photos/cabbage-rolls.jpg" alt="Cabbage rolls in a tray"></div><figcaption>Buckwheat &amp; mushroom gołąbki</figcaption></figure>
   </div>
 
-  <p class="plus">Plus our 24-hour sourdough, <b>$4.95–$9.00</b></p>
+  <div class="menu">
+    <div>
+      <section>
+        <h2>Soups <small>Zupy</small></h2>
+        <ul>
+          <li><span class="n">Clear red beet soup</span><span class="dots"></span><span class="p">$6.50 / $12.75</span></li>
+          <li><span class="n">Wild mushroom soup</span><span class="dots"></span><span class="p">$8.75 / $17.25</span></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Pierogi <small>frozen, to cook at home</small></h2>
+        <ul>
+          <li><span class="n">Sauerkraut &amp; mushroom, 10</span><span class="dots"></span><span class="p">$19.50</span></li>
+          <li><span class="n">Cheese &amp; potato, 10</span><span class="dots"></span><span class="p">$19.50</span></li>
+          <li><span class="n">Wild mushroom dumplings, 12</span><span class="dots"></span><span class="p">$22.50</span></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Bread <small>Chleb</small></h2>
+        <ul>
+          <li><span class="n">24-hour sourdough</span><span class="dots"></span><span class="p">$4.95 / $9.00</span></li>
+        </ul>
+      </section>
+    </div>
+    <div>
+      <section>
+        <h2>For the table <small>Na stół</small></h2>
+        <ul>
+          <li><span class="n">Cabbage roll with buckwheat</span><span class="dots"></span><span class="p">$7.00</span></li>
+          <li><span class="n">Sauerkraut &amp; mushroom croquette</span><span class="dots"></span><span class="p">$7.00</span></li>
+          <li><span class="n">Fish under vegetables &amp; tomato, 2 lb</span><span class="dots"></span><span class="p">$25.00</span></li>
+          <li><span class="n">Sauerkraut &amp; mushrooms</span><span class="dots"></span><span class="p">$12.00 / $23.75</span></li>
+          <li><span class="n">Wild mushroom gravy, 16 oz</span><span class="dots"></span><span class="p">$8.75</span></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Sweet things <small>Słodkości</small></h2>
+        <ul>
+          <li><span class="n">Gingerbread cookie box</span><span class="dots"></span><span class="p">$35–$150</span></li>
+          <li><span class="n">Poppy seed paste, 16 oz</span><span class="dots"></span><span class="p">$8.50</span></li>
+        </ul>
+      </section>
+    </div>
+  </div>
 
   <div class="band">
     <p class="smac">Wesołych Świąt from North 8th.</p>
