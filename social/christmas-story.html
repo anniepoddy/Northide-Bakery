@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Northside Bakery, Christmas Eve story</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..700,50&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<style>
+  :root { --red:#9A1B1F; --deep:#741417; --cream:#F3E6CF; --paper:#FBF6EC; --ink:#2B1D1E; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1080px; height:1920px; background:var(--cream); color:var(--ink); font-family:"EB Garamond",serif; overflow:hidden; position:relative; }
+  /* Doodles at the edges, like the paper bag */
+  .d { position:absolute; opacity:.9; }
+  .d img { width:100%; display:block; }
+  .top { position:absolute; top:200px; left:0; right:0; text-align:center; }
+  .logo { width:280px; }
+  h1 { font-family:"Fraunces",serif; font-variation-settings:"SOFT" 50; font-weight:600; color:var(--red);
+       font-size:128px; line-height:.95; letter-spacing:-.02em; margin-top:18px; }
+  h1 em { font-style:italic; font-weight:500; }
+  .when { font-variant:small-caps; text-transform:lowercase; letter-spacing:.14em; font-weight:600; font-size:34px; color:var(--ink); margin-top:22px; }
+  .when i { font-variant:normal; text-transform:none; letter-spacing:0; font-style:italic; font-weight:400; color:var(--red); }
+  .photos { position:absolute; top:665px; left:70px; right:70px; display:flex; gap:24px; }
+  .photos figure { flex:1; height:300px; border-radius:150px 150px 10px 10px; overflow:hidden; border:5px solid var(--paper); box-shadow:0 10px 26px rgba(43,29,30,.18); }
+  .photos img { width:100%; height:100%; object-fit:cover; }
+  .menu { position:absolute; top:1005px; left:80px; right:80px; display:grid; grid-template-columns:1fr 1fr; gap:0 56px; }
+  h2 { font-family:"Fraunces",serif; font-style:italic; font-weight:500; color:var(--red); font-size:46px; line-height:1; }
+  h2 + .pl { font-style:italic; color:var(--red); font-size:26px; margin:4px 0 14px; }
+  ul { list-style:none; }
+  li { font-size:29px; line-height:1.18; padding:5px 0; border-bottom:1.5px dotted rgba(154,27,31,.35); display:flex; justify-content:space-between; gap:12px; }
+  li:last-child { border-bottom:none; }
+  li span.p { font-variant-numeric:oldstyle-nums; white-space:nowrap; color:var(--deep); }
+  li small { display:block; font-style:italic; color:var(--red); font-size:22px; }
+  .note { font-style:italic; font-size:24px; color:var(--ink); margin-top:6px; opacity:.85; }
+  .band { position:absolute; left:0; right:0; top:1500px; background:var(--red); color:var(--cream); text-align:center; padding:26px 60px 30px; }
+  .band .cta { font-family:"Fraunces",serif; font-weight:600; font-size:50px; letter-spacing:-.01em; }
+  .band .sub { font-variant:small-caps; text-transform:lowercase; letter-spacing:.14em; font-weight:600; font-size:28px; margin-top:10px; }
+  .smac { margin-bottom:6px; font-family:"Fraunces",serif; font-style:italic; font-weight:500; font-size:34px; color:var(--cream); font-size:30px; }
+</style>
+</head>
+<body>
+  <div class="d" style="top:120px;left:-40px;width:230px;transform:rotate(-14deg)"><img src="../images/doodles/makowiec.svg" alt=""></div>
+  <div class="d" style="top:150px;right:-30px;width:200px;transform:rotate(12deg)"><img src="../images/doodles/wheat.svg" alt=""></div>
+  <div class="d" style="top:470px;left:-20px;width:150px;transform:rotate(8deg)"><img src="../images/doodles/pierogi.svg" alt=""></div>
+  <div class="d" style="top:460px;right:-10px;width:160px;transform:rotate(-6deg)"><img src="../images/doodles/pierozek-character.svg" alt=""></div>
+
+  <div class="top">
+    <img class="logo" src="../images/logo/logo-red.png" alt="Northside Bakery, est. 1992">
+    <h1>Christmas <em>Eve</em></h1>
+    <p class="when"><i>Wigilia</i> · Thursday, December 24</p>
+  </div>
+
+  <div class="photos">
+    <figure><img src="../images/photos/pierogi-handmade-sm.jpg" alt=""></figure>
+    <figure><img src="../images/photos/chrusciki-sm.jpg" alt=""></figure>
+    <figure><img src="../images/photos/babka-chocolate-sm.jpg" alt=""></figure>
+  </div>
+
+  <div class="menu">
+    <div>
+      <h2>Pierogi by the tray</h2>
+      <p class="pl">Pierogi na Wigilię</p>
+      <ul>
+        <li><span>Sauerkraut &amp; mushroom</span><span class="p">$1.75</span></li>
+        <li><span>Cheese &amp; potato</span><span class="p">$1.65</span></li>
+        <li><span>Buckwheat</span><span class="p">$1.75</span></li>
+        <li><span>Lentil or spinach</span><span class="p">$1.75</span></li>
+        <li><span>Blueberry</span><span class="p">$1.95</span></li>
+        <li><span>Meat</span><span class="p">$1.85</span></li>
+      </ul>
+      <p class="note">Priced each. Mix any fillings.</p>
+    </div>
+    <div>
+      <h2>For the table</h2>
+      <p class="pl">Ciasta świąteczne</p>
+      <ul>
+        <li><span>Poppy seed roll<small>Makowiec</small></span></li>
+        <li><span>Gingerbread loaf<small>Piernik</small></span><span class="p">$12.50</span></li>
+        <li><span>Angel wings<small>Chruściki</small></span></li>
+        <li><span>Spit cake<small>Sękacz</small></span><span class="p">$11 / lb</span></li>
+        <li><span>Babka &amp; cheesecake<small>Babka i sernik</small></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="band">
+    <p class="smac">Wesołych Świąt from North 8th.</p>
+    <p class="cta">Preorder: (718) 782-5551</p>
+    <p class="sub">149 N 8th St, Williamsburg · @northsidebakery</p>
+  </div>
+</body>
+</html>
