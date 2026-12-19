@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Northside Bakery, Christmas cakes menu</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..700,50&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<style>
+  /* Two letter-size pages. Items come from the bakery's Christmas cake flyer.
+     Photos are cut out of that flyer (photos/). No prices were on the flyer. */
+  @page { size: letter; margin: 0; }
+  :root { --red:#9A1B1F; --deep:#741417; --cream:#F3E6CF; --paper:#FBF6EC; --ink:#2B1D1E; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"EB Garamond",serif; color:var(--ink); background:#ddd; }
+  .page { width:8.5in; height:11in; background:var(--paper); position:relative; overflow:hidden; page-break-after:always; margin:0 auto; }
+  .page:last-child { page-break-after:auto; }
+  .frame { position:absolute; inset:.32in; border:1.5px solid rgba(154,27,31,.55); }
+  .frame::after { content:""; position:absolute; inset:5px; border:.75px solid rgba(154,27,31,.35); }
+  .d { position:absolute; opacity:.85; } .d img { width:100%; display:block; }
+  .inner { position:absolute; inset:.62in .7in .55in; }
+
+  header { text-align:center; }
+  .logo { width:1.55in; }
+  h1 { font-family:"Fraunces",serif; font-variation-settings:"SOFT" 50; font-weight:600; color:var(--red); font-size:50px; line-height:1; letter-spacing:-.02em; margin-top:2px; }
+  h1 em { font-style:italic; font-weight:500; }
+  .sub { font-style:italic; color:var(--red); font-size:19px; margin-top:4px; }
+  .rule { width:1.1in; height:1px; background:var(--red); opacity:.5; margin:12px auto 0; }
+
+  .shots { display:flex; justify-content:space-between; align-items:flex-end; gap:.2in; margin:.18in .1in 0; height:1.55in; }
+  .shots img { max-height:100%; max-width:31%; object-fit:contain; filter:drop-shadow(0 6px 7px rgba(43,29,30,.22)); }
+
+  h2 { font-family:"Fraunces",serif; font-weight:600; color:var(--red); font-size:27px; line-height:1; letter-spacing:-.01em; display:flex; align-items:baseline; gap:10px; }
+  h2 small { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; font-size:17px; }
+  h2::after { content:""; flex:1; height:1px; background:rgba(154,27,31,.35); transform:translateY(-6px); }
+  section { margin-top:.24in; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:0 .45in; margin-top:8px; }
+  .cols.three { grid-template-columns:1fr 1fr 1fr; gap:0 .3in; }
+  .it { padding:5px 0 6px; border-bottom:1px dotted rgba(154,27,31,.3); break-inside:avoid; }
+  .it .n { font-variant:small-caps; text-transform:lowercase; letter-spacing:.09em; font-weight:600; font-size:15.5px; line-height:1.15; }
+  .it .p { font-style:italic; color:var(--red); font-size:15.5px; line-height:1.2; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:0 .45in; }
+
+  footer { position:absolute; left:0; right:0; bottom:0; text-align:center; }
+  footer .cta { font-family:"Fraunces",serif; font-weight:600; font-size:23px; color:var(--red); }
+  footer .line { font-variant:small-caps; text-transform:lowercase; letter-spacing:.12em; font-weight:600; font-size:14px; margin-top:4px; }
+  footer .motto { font-family:"Fraunces",serif; font-style:italic; font-weight:500; color:var(--red); font-size:16px; margin-top:6px; }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: cheesecakes, Christmas classics, cake rolls -->
+<div class="page">
+  <div class="frame"></div>
+  <div class="d" style="top:.12in;left:.05in;width:1.15in;transform:rotate(-14deg)"><img src="../../images/doodles/makowiec.svg" alt=""></div>
+  <div class="d" style="top:.18in;right:.08in;width:1.0in;transform:rotate(14deg)"><img src="../../images/doodles/wheat.svg" alt=""></div>
+  <div class="inner">
+    <header>
+      <img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery, est. 1992">
+      <h1>Christmas <em>cakes</em></h1>
+      <p class="sub">Ciasta na święta · made in our shop on North 8th</p>
+      <div class="rule"></div>
+    </header>
+
+    <div class="shots" style="height:1.9in;margin-top:.24in">
+      <img src="photos/cherry-cheesecake.png" alt="Cherry cheesecake">
+      <img src="photos/marble-cheesecake.png" alt="Marble cheesecake with fruit glaze">
+      <img src="photos/peach-cheesecake.png" alt="Peach cheesecake">
+    </div>
+
+    <section>
+      <h2>Cheesecakes <small>Serniki</small></h2>
+      <div class="cols three">
+        <div class="it"><p class="n">Cracow cheesecake</p><p class="p">Sernik krakowski</p></div>
+        <div class="it"><p class="n">Vienna cheesecake</p><p class="p">Sernik wiedeński</p></div>
+        <div class="it"><p class="n">Creamy cheesecake</p><p class="p">Sernik kremowy</p></div>
+        <div class="it"><p class="n">Poppy seed cheesecake</p><p class="p">Sernik z makiem</p></div>
+        <div class="it"><p class="n">Cherry cheesecake</p><p class="p">Sernik z wiśnią</p></div>
+        <div class="it"><p class="n">Peach cheesecake</p><p class="p">Sernik z brzoskwinią</p></div>
+        <div class="it"><p class="n">Marble cheesecake</p><p class="p">Sernik marmurkowy</p></div>
+        <div class="it"><p class="n">Danish cheesecake</p><p class="p">Sernik duński</p></div>
+        <div class="it"><p class="n">Plain cheesecake</p><p class="p">Sernik z pudrem</p></div>
+        <div class="it"><p class="n">Cheesecake with jello</p><p class="p">Sernik z galaretką</p></div>
+        <div class="it"><p class="n">Chilled cheesecake</p><p class="p">Sernik na zimno</p></div>
+        <div class="it"><p class="n">New York cheesecake</p><p class="p">Chocolate-covered</p></div>
+      </div>
+    </section>
+
+    <div class="pair">
+      <section>
+        <h2>Christmas classics <small>Klasyka</small></h2>
+        <div class="cols" style="grid-template-columns:1fr">
+          <div class="it"><p class="n">Honey chocolate loaf</p><p class="p">Piernik</p></div>
+          <div class="it"><p class="n">Dried fruit cake</p><p class="p">Keks</p></div>
+        </div>
+      </section>
+      <section>
+        <h2>Cake rolls <small>Rolady</small></h2>
+        <div class="cols">
+          <div class="it"><p class="n">Apple</p><p class="p">Rolada jabłkowa</p></div>
+          <div class="it"><p class="n">Chocolate</p><p class="p">Rolada czekoladowa</p></div>
+          <div class="it"><p class="n">Strawberry</p><p class="p">Rolada truskawkowa</p></div>
+          <div class="it"><p class="n">Red velvet</p><p class="p">Rolada red velvet</p></div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <p class="cta">Order ahead: (718) 782-5551</p>
+      <p class="line">149 N 8th St, Brooklyn · @northsidebakery</p>
+    </footer>
+  </div>
+</div>
+
+<!-- PAGE 2: layer cakes -->
+<div class="page">
+  <div class="frame"></div>
+  <div class="d" style="top:.14in;left:.06in;width:1.0in;transform:rotate(-10deg)"><img src="../../images/doodles/rolling-pin.svg" alt=""></div>
+  <div class="d" style="top:.16in;right:.06in;width:1.0in;transform:rotate(12deg)"><img src="../../images/doodles/whisk.svg" alt=""></div>
+  <div class="inner">
+    <header>
+      <h1>Layer <em>cakes</em></h1>
+      <p class="sub">Ciasta przekładane · by the slab or the slice</p>
+      <div class="rule"></div>
+    </header>
+
+    <div class="shots" style="height:1.85in">
+      <img src="photos/spartak.png" alt="Spartak layer cake">
+      <img src="photos/raspberry-cloud.png" alt="Raspberry cloud cake">
+      <img src="photos/snickers.png" alt="Snickers cake with walnuts">
+    </div>
+
+    <section>
+      <h2>Polish favorites <small>Polskie klasyki</small></h2>
+      <div class="cols three">
+        <div class="it"><p class="n">Mountain cake</p><p class="p">Karpatka</p></div>
+        <div class="it"><p class="n">Black &amp; white layer cake</p><p class="p">Metrowiec</p></div>
+        <div class="it"><p class="n">Spartak</p><p class="p">Spartak</p></div>
+        <div class="it"><p class="n">Poppy seed layer cake</p><p class="p">Makowe przekładane</p></div>
+        <div class="it"><p class="n">Royal layer cake</p><p class="p">Ciasto królewskie</p></div>
+        <div class="it"><p class="n">Honey cake</p><p class="p">Ciasto miodowe</p></div>
+        <div class="it"><p class="n">Honey layer cake</p><p class="p">Ciasto grysikowe</p></div>
+        <div class="it"><p class="n">Gingerbread layer cake</p><p class="p">Ciasto piernikowe</p></div>
+        <div class="it"><p class="n">Plum delight</p><p class="p">Przysmak śliwkowy</p></div>
+        <div class="it"><p class="n">Raspberry cloud cake</p><p class="p">Chmurka malinowa</p></div>
+        <div class="it"><p class="n">Almond fantasy</p><p class="p">Fantazja migdałowa</p></div>
+        <div class="it"><p class="n">Marcello cake</p><p class="p">Ciasto Marcello</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Fruit &amp; apple <small>Owocowe</small></h2>
+      <div class="cols three">
+        <div class="it"><p class="n">Apple cake</p><p class="p">Jabłecznik</p></div>
+        <div class="it"><p class="n">Sponge apple cake</p><p class="p">Biszkopt z jabłkami</p></div>
+        <div class="it"><p class="n">Apple &amp; cherry cake</p><p class="p">Jabłecznik z wiśnią</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Chocolate, coffee &amp; caramel <small>Słodsze</small></h2>
+      <div class="cols three">
+        <div class="it"><p class="n">Triple chocolate cake</p><p class="p">Potrójny czekoladowy sen</p></div>
+        <div class="it"><p class="n">Snickers cake</p><p class="p">Ciasto Snickers</p></div>
+        <div class="it"><p class="n">3-Bit caramel cake</p><p class="p">Ciasto 3-Bit</p></div>
+        <div class="it"><p class="n">Mocha cake</p><p class="p">Ciasto kawowe</p></div>
+        <div class="it"><p class="n">Tiramisu</p><p class="p">Tiramisu</p></div>
+        <div class="it"><p class="n">Carrot cake</p><p class="p">Ciasto marchewkowe</p></div>
+      </div>
+    </section>
+
+    <footer>
+      <p class="cta">Order ahead: (718) 782-5551</p>
+      <p class="line">149 N 8th St, Brooklyn · @northsidebakery</p>
+      <p class="motto">Wesołych Świąt from North 8th.</p>
+    </footer>
+  </div>
+</div>
+
+</body>
+</html>
