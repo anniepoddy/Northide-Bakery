@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Polish plates · Northside Bakery</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..700,50&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<style>@page { size: letter; margin: 0; }
+:root { --red:#9A1B1F; --deep:#741417; --cream:#F3E6CF; --paper:#FBF6EC; --ink:#2B1D1E; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"EB Garamond",serif; color:var(--ink); background:#ddd; font-feature-settings:"onum"; }
+.page { width:8.5in; height:11in; background:var(--paper); position:relative; overflow:hidden; page-break-after:always; margin:0 auto; }
+.page:last-child { page-break-after:auto; }
+.inner { position:absolute; inset:.5in .6in .85in; }
+h1,h2,h3 { font-family:"Fraunces",serif; font-weight:600; font-variation-settings:"SOFT" 50; color:var(--red); letter-spacing:-.01em; }
+.top { display:flex; align-items:center; gap:.3in; }
+.top .logo { width:.85in; }
+.top h1 { font-size:48px; line-height:1; }
+.top .sub { font-style:italic; color:var(--red); font-size:19px; margin-top:6px; }
+.feats { display:grid; grid-template-columns:1fr 1fr; gap:.2in .3in; margin-top:.2in; }
+.feat img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:4px; display:block; }
+.row { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+.feat .row { margin-top:9px; }
+.feat h3 { font-size:24px; }
+.pr { font-family:"Fraunces",serif; font-weight:600; font-variation-settings:"SOFT" 50; color:var(--red); font-size:19px; white-space:nowrap; font-feature-settings:"lnum"; }
+.feat .pr { font-size:21px; }
+.pl { font-style:italic; color:var(--red); font-size:16px; }
+.d { font-size:15.5px; line-height:1.3; margin-top:3px; }
+section { margin-top:.26in; }
+h2 { font-size:28px; margin-bottom:.08in; }
+h2 small { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; font-size:18px; margin-left:6px; }
+.note { font-style:italic; font-size:15px; margin:-2px 0 8px; }
+.cols2 { display:grid; grid-template-columns:1fr 1fr; gap:.1in .35in; }
+.it { margin-bottom:7px; }
+.it .n { font-family:"Fraunces",serif; font-style:italic; font-weight:500; font-variation-settings:"SOFT" 50; font-size:18px; }
+.it .pl { font-size:15px; margin-top:-1px; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:.42in; }
+.two section:first-child { margin-top:0; }
+.byo { background:var(--red); color:var(--cream); border-radius:4px; padding:.2in .24in; margin-top:.26in; }
+.byo h3 { color:var(--cream); font-size:23px; }
+.byo .pl { color:var(--cream); opacity:.9; }
+.byo .big { font-family:"Fraunces",serif; font-weight:600; font-variation-settings:"SOFT" 50; font-size:40px; line-height:1.1; margin:6px 0 4px; font-feature-settings:"lnum"; }
+.byo .big span { font-size:19px; font-weight:400; }
+.byo p { font-size:16px; line-height:1.3; }
+.soupprice { display:flex; gap:22px; font-size:17px; margin-bottom:8px; }
+.soupprice b { font-family:"Fraunces",serif; color:var(--red); font-feature-settings:"lnum"; }
+.soupgrid { display:grid; grid-template-columns:1fr 1fr; gap:2px 14px; }
+.soupgrid p { font-size:16px; line-height:1.25; }
+.soupgrid .n { font-family:"Fraunces",serif; font-style:italic; font-weight:500; font-variation-settings:"SOFT" 50; font-size:16.5px; }
+.soupgrid .pl { font-size:14.5px; display:block; }
+.hours { margin-top:.26in; font-size:15.5px; line-height:1.4; border-top:1px solid rgba(154,27,31,.25); padding-top:10px; }
+.hours b { color:var(--red); }
+footer { position:absolute; left:0; right:0; bottom:0; height:.55in; background:var(--red); color:var(--cream); display:flex; align-items:center; justify-content:space-between; padding:0 .6in; font-variant:all-small-caps; letter-spacing:.12em; font-size:15px; font-weight:600; }
+.cols3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:.06in .28in; }
+.cols3 .d { font-size:14.5px; }
+.cols3 .it .n { font-size:17px; }
+.cols3 .pr { font-size:17px; }
+</style></head><body><div class="page"><div class="inner">
+<header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><h1>Polish plates</h1><p class="sub">Talerze polskie · Polish home cooking, made fresh every day</p></div></header>
+<div class="feats"><article class="feat"><img src="pierogi-kielbasa-plate.jpg" alt="Polish Sampler"><div class="row"><h3>Polish Sampler</h3><span class="pr">$21.95</span></div><p class="pl">Talerz degustacyjny</p><p class="d">A little of everything: six pierogi under fried onions, grilled kielbasa and smoked pork belly, with sour cream.</p></article><article class="feat"><img src="golabki.jpg" alt="Polish Plate"><div class="row"><h3>Polish Plate</h3><span class="pr">$18.95</span></div><p class="pl">Talerz polski</p><p class="d">A cabbage roll in tomato sauce, kielbasa with onions, four ruskie pierogi and sauerkraut salad.</p></article><article class="feat"><img src="kielbasa-plate.jpg" alt="Kielbasa Plate"><div class="row"><h3>Kielbasa Plate</h3><span class="pr">$15.95</span></div><p class="pl">Kiełbasa z cebulą</p><p class="d">Two links of Polish kielbasa with golden onions, mashed potatoes and dill pickles.</p></article><article class="feat"><img src="cutlet-plate.jpg" alt="Cutlet &amp; Karkówka"><div class="row"><h3>Cutlet &amp; Karkówka</h3><span class="pr">$19.95</span></div><p class="pl">Kotlet i karkówka</p><p class="d">A golden breaded cutlet and slow-cooked pork in gravy, with sauerkraut salad and broccoli.</p></article></div>
+<section><h2>More plates <small>Więcej talerzy</small></h2><div class="cols3"><div class="it"><div class="row"><span class="n">Gołąbki Plate</span><span class="pr">$16.95</span></div><p class="pl">Gołąbki</p><p class="d">Two cabbage rolls in tomato sauce, mashed potatoes, beet salad.</p></div><div class="it"><div class="row"><span class="n">Pierogi Plate</span><span class="pr">$14.95</span></div><p class="pl">Pierogi</p><p class="d">Eight pierogi, two kinds, fried onions and sour cream.</p></div><div class="it"><div class="row"><span class="n">Karkówka Plate</span><span class="pr">$17.95</span></div><p class="pl">Karkówka</p><p class="d">Pork slow-cooked in onion gravy, mashed potatoes, carrot salad.</p></div><div class="it"><div class="row"><span class="n">Fish Plate</span><span class="pr">$16.95</span></div><p class="pl">Ryba</p><p class="d">Fried or Greek-style fish, potatoes and coleslaw.</p></div><div class="it"><div class="row"><span class="n">Garden Plate</span><span class="pr">$15.95</span></div><p class="pl">Talerz jarski</p><p class="d">Spinach and lentil pierogi, spinach croquette, two salads.</p></div><div class="it"><div class="row"><span class="n">Soup &amp; Pierogi</span><span class="pr">$11.95</span></div><p class="pl">Zupa i pierogi</p><p class="d">A small soup of the day and four pierogi.</p></div></div></section>
+</div><footer><span>Northside Bakery · 149 N 8th St, Brooklyn</span><span>Baked on North 8th since 1992</span><span>1</span></footer></div><div class="page"><div class="inner two">
+<div class="col">
+<section><h2>Pierogi <small></small></h2><p class=note>Handmade, priced each. Boiled or fried, with onions and sour cream.</p><div class="it"><div class="row"><span class="n">Cheese &amp; potato</span><span class="pr">1.65</span></div><p class="pl">Ruskie</p></div><div class="it"><div class="row"><span class="n">Meat</span><span class="pr">1.85</span></div><p class="pl">Z mięsem</p></div><div class="it"><div class="row"><span class="n">Spinach</span><span class="pr">1.75</span></div><p class="pl">Ze szpinakiem</p></div><div class="it"><div class="row"><span class="n">Lentil</span><span class="pr">1.75</span></div><p class="pl">Z soczewicą</p></div><div class="it"><div class="row"><span class="n">Buckwheat</span><span class="pr">1.75</span></div><p class="pl">Z kaszą gryczaną</p></div><div class="it"><div class="row"><span class="n">Sauerkraut &amp; mushroom</span><span class="pr">1.75</span></div><p class="pl">Z kapustą i grzybami</p></div><div class="it"><div class="row"><span class="n">Blueberry</span><span class="pr">1.95</span></div><p class="pl">Z jagodami</p></div></section>
+<section><h2>Specials <small>Specjały</small></h2><div class="it"><div class="row"><span class="n">Blintzes</span><span class="pr">4.25</span></div><p class="pl">Naleśniki</p><p class="d">Sweet cheese, apple, or cheese &amp; fruit</p></div><div class="it"><div class="row"><span class="n">Croquette</span><span class="pr">4.95</span></div><p class="pl">Krokiet</p><p class="d">Meat, spinach, or sauerkraut &amp; mushroom</p></div><div class="it"><div class="row"><span class="n">Potato dumpling with meat</span><span class="pr">4.75</span></div><p class="pl">Pyza</p></div><div class="it"><div class="row"><span class="n">Stuffed cabbage roll</span><span class="pr"></span></div><p class="pl">Gołąbek</p><p class="d">Rice &amp; meat, or buckwheat &amp; mushroom</p></div></section>
+</div>
+<div class="col">
+<section><h2>Soup of the day <small>Zupa dnia</small></h2><p class=note>Two or three soups every day from this list.</p><div class="soupprice"><span>Small <b>4.25</b></span><span>Large <b>7.95</b></span></div><div class="soupgrid"><p><span class="n">Pickle</span> <span class="pl">Ogórkowa</span></p><p><span class="n">Red beet</span> <span class="pl">Barszcz czerwony</span></p><p><span class="n">Mushroom</span> <span class="pl">Grzybowa</span></p><p><span class="n">Barley</span> <span class="pl">Krupnik</span></p><p><span class="n">Pea</span> <span class="pl">Grochówka</span></p><p><span class="n">Sauerkraut</span> <span class="pl">Kapuśniak</span></p><p><span class="n">Chicken noodle</span> <span class="pl">Rosół</span></p><p><span class="n">Sorrel</span> <span class="pl">Szczawiowa</span></p><p><span class="n">Tomato</span> <span class="pl">Pomidorowa</span></p><p><span class="n">Vegetable</span> <span class="pl">Jarzynowa</span></p></div></section>
+<section><h2>Salads &amp; sides <small>Surówki i dodatki</small></h2><p class=note>From the hot food bar, by the pound.</p><div class="soupgrid"><p><span class="n">Mashed potatoes</span> <span class="pl">&nbsp;</span></p><p><span class="n">Cucumber salad</span> <span class="pl">Mizeria</span></p><p><span class="n">Beet salad</span> <span class="pl">Buraczki</span></p><p><span class="n">Carrot salad</span> <span class="pl">Surówka z marchewki</span></p><p><span class="n">Sauerkraut salad</span> <span class="pl">Kapusta kiszona</span></p><p><span class="n">Homemade coleslaw</span> <span class="pl">&nbsp;</span></p><p><span class="n">Spring salad</span> <span class="pl">Surówka wiosenna</span></p></div></section>
+<aside class="byo"><h3>Build your own lunch</h3><p class="pl">Obiad na wagę</p><p class="big">$10.50 <span>per lb</span></p><p>Fill a container with any mix of mains, sides and salads from the hot food bar.</p></aside>
+<p class="hours"><b>Hours</b> · Monday to Friday 7&nbsp;am to 8&nbsp;pm<br>Saturday 9&nbsp;am to 5&nbsp;pm · Closed Sunday</p>
+</div>
+</div><footer><span>Northside Bakery · 149 N 8th St, Brooklyn</span><span>Baked on North 8th since 1992</span><span>2</span></footer></div></body></html>
