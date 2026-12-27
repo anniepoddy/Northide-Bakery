@@ -20,7 +20,7 @@ DAYS={
   mains=[('Slow-cooked pork','Karkówka'),('Pork patty','Kotlet mielony'),('Chicken breast with spinach','Pierś ze szpinakiem'),
    ('Chicken cutlet','Kotlet z kury'),('Roasted chicken legs','Udka pieczone'),('Fish cutlet','Filet z ryby smażony')],
   sides=[('Potato dumplings','Kopytka'),('Mashed potatoes','Ziemniaki puree'),('Red potatoes','Ziemniaki czerwone'),('Broccoli','Brokuły')],
-  deli=[('Pâté','Pasztet'),('Tuna salad','Sałatka z tuńczyka'),('Egg spread','Pasta jajeczna'),("Farmer's cheese spread",'Twarożek')]),
+  deli=[]),
 }
 def li(a,b): return f'<li><span class="n">{E(a)}</span><span class="pl">{E(b)}</span></li>'
 def build(day,d):
@@ -30,8 +30,8 @@ def build(day,d):
 <div class="two">
 <div>
 <section><h2>Mains <small>Dania główne</small></h2><p class="note">Mix and match. We weigh it at the register.</p><ul>{''.join(li(*m) for m in d['mains']+[BIGOS])}</ul></section>
-<section><h2>Stuffed cabbage <small>Every day</small></h2><p class="plh">Gołąbki</p><ul>
-{li('Meat','In tomato sauce · Z mięsem')}
+<section><h2>Stuffed cabbage</h2><p class="plh">Gołąbki</p><ul>
+{li('Meat & rice','In tomato sauce · Z mięsem i ryżem')}
 {li('Buckwheat & mushroom','In mushroom sauce · Z kaszą i grzybami')}
 </ul></section>
 <section><h2>Blintzes <small>Naleśniki · 4.25 each</small></h2><ul>{li('Strawberry or sweet cheese','Z truskawkami lub z serem na słodko')}</ul></section>

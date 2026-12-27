@@ -7,8 +7,8 @@ Use this when making the menu for each day.
 - Hot bar price: $10.50 per lb, mix and match
 - Soup: small $4.25, large $7.95
 - Mains: Hunter's stew (Bigos: sauerkraut, cabbage & pork)
-- Stuffed cabbage (Gołąbki), two kinds:
-  - Meat, in tomato sauce (z mięsem)
+- Stuffed cabbage (Gołąbki), two kinds (no "every day" label on the menu):
+  - Meat & rice, in tomato sauce (z mięsem i ryżem)
   - Buckwheat & mushroom, in mushroom sauce (z kaszą i grzybami)
 - Salads (the same five every day): beet (Buraczki), carrot (Surówka z marchewki),
   spring (Surówka wiosenna), coleslaw (Surówka z kapusty), sauerkraut (Kapusta kiszona)
@@ -33,6 +33,7 @@ Closed Sunday.
 
 The other mains and the sides come from that day's order sheet (Food from Bedford).
 Use store prices on the menu, never the order sheet's cost column.
+Deli items on the sheet (pâté, tuna salad, egg spread, twarożek) go on a separate deli menu, not the hot bar.
 
 ## Building
 
