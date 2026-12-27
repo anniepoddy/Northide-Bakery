@@ -19,7 +19,7 @@ DAYS={
  'tuesday':dict(
   mains=[('Slow-cooked pork','Karkówka'),('Pork patty','Kotlet mielony'),('Chicken breast with spinach','Pierś ze szpinakiem'),
    ('Chicken cutlet','Kotlet z kury'),('Roasted chicken legs','Udka pieczone'),('Fish cutlet','Filet z ryby smażony')],
-  sides=[('Potato dumplings','Kopytka'),('Mashed potatoes','Ziemniaki puree'),('Red potatoes','Ziemniaki czerwone'),('Broccoli','Brokuły')],
+  sides=[('Potato dumplings','Kopytka'),('Mashed potatoes','Ziemniaki puree'),('Red potatoes','Ziemniaki czerwone'),('Roasted carrots','Marchewka pieczona'),('Broccoli','Brokuły')],
   deli=[]),
 }
 def li(a,b): return f'<li><span class="n">{E(a)}</span><span class="pl">{E(b)}</span></li>'

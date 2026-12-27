@@ -33,6 +33,7 @@ Closed Sunday.
 
 The other mains and the sides come from that day's order sheet (Food from Bedford).
 Use store prices on the menu, never the order sheet's cost column.
+"marchewka" on the sheet is a roasted carrot side (Marchewka pieczona), separate from the carrot salad.
 Deli items on the sheet (pâté, tuna salad, egg spread, twarożek) go on a separate deli menu, not the hot bar.
 
 ## Building
