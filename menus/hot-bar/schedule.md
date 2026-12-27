@@ -36,5 +36,8 @@ Use store prices on the menu, never the order sheet's cost column.
 
 ## Building
 
-`src/build_hotbar.py` and `src/hotbar.css` make monday.html; the PDF and PNG are
-rendered with Playwright (`src/hotbarpdf.js`).
+Add the day's mains, sides and deli items to DAYS in `src/build_hotbar.py`, then:
+
+    cd menus/hot-bar/src && python3 -I build_hotbar.py && node hotbarpdf.js tuesday
+
+That writes `<day>.html`, `<day>-hot-bar.pdf` and `<day>.png` in menus/hot-bar.
