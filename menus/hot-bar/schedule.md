@@ -1,0 +1,40 @@
+# Hot bar: what stays the same and what changes
+
+Use this when making the menu for each day.
+
+## Every day (the same on every menu)
+
+- Hot bar price: $10.50 per lb, mix and match
+- Soup: small $4.25, large $7.95
+- Mains: Hunter's stew (Bigos: sauerkraut, cabbage & pork)
+- Stuffed cabbage (Gołąbki), two kinds:
+  - Meat, in tomato sauce (z mięsem)
+  - Buckwheat & mushroom, in mushroom sauce (z kaszą i grzybami)
+- Salads (the same five every day): beet (Buraczki), carrot (Surówka z marchewki),
+  spring (Surówka wiosenna), coleslaw (Surówka z kapusty), sauerkraut (Kapusta kiszona)
+- Pierogi, $1.95 each, flavors rotate: potato & cheese (Ruskie), sauerkraut & mushroom
+  (Z kapustą i grzybami), meat (Z mięsem), spinach (Ze szpinakiem)
+- Blintzes (Naleśniki), $4.25 each: strawberry or sweet cheese
+
+## Soups by day
+
+| Day       | Soups                                                              |
+|-----------|--------------------------------------------------------------------|
+| Monday    | Pea (Grochówka) and pickle (Ogórkowa)                              |
+| Tuesday   | Barley (Krupnik) and red beet (Barszcz czerwony)                   |
+| Wednesday | Mushroom (Grzybowa) and sauerkraut (Kapuśniak)                     |
+| Thursday  | Tomato (Pomidorowa) and vegetable (Jarzynowa)                      |
+| Friday    | Sorrel (Szczawiowa) or chicken noodle (Rosół)                      |
+| Saturday  | Dill soup with egg drop noodles (Koperkowa z lanymi kluskami)      |
+
+Closed Sunday.
+
+## Changes by day
+
+The other mains and the sides come from that day's order sheet (Food from Bedford).
+Use store prices on the menu, never the order sheet's cost column.
+
+## Building
+
+`src/build_hotbar.py` and `src/hotbar.css` make monday.html; the PDF and PNG are
+rendered with Playwright (`src/hotbarpdf.js`).
