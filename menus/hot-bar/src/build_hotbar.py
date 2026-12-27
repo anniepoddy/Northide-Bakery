@@ -41,7 +41,7 @@ def build(day,d):
 <section><h2>Salads <small>Surówki</small></h2><p class="note">The same five, every day.</p><ul class="g2">{''.join(li(*x) for x in SALADS)}</ul></section>
 <section><h2>Sides <small>Dodatki</small></h2><ul class="g2">{''.join(li(*x) for x in d['sides'])}</ul>{deli}</section>
 <section><h2>Pierogi <small>1.95 each</small></h2><p class="note">Flavors rotate. Ask what's out today.</p><ul class="inl">
-{li('Potato & cheese','Ruskie')}{li('Sauerkraut & mushroom','Z kapustą i grzybami')}{li('Meat','Z mięsem')}{li('Spinach','Ze szpinakiem')}
+{li('Potato & cheese','Ruskie')}{li('Sauerkraut & mushroom','Z kapustą i grzybami')}{li('Meat','Z mięsem')}{li('Spinach & cheese','Ze szpinakiem i serem')}
 </ul></section>
 </div></div>
 </div><footer><span>Northside Bakery · 149 N 8th St, Brooklyn</span><span>While it lasts · Smacznego!</span></footer></div>'''

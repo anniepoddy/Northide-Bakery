@@ -13,7 +13,7 @@ Use this when making the menu for each day.
 - Salads (the same five every day): beet (Buraczki), carrot (Surówka z marchewki),
   spring (Surówka wiosenna), coleslaw (Surówka z kapusty), sauerkraut (Kapusta kiszona)
 - Pierogi, $1.95 each, flavors rotate: potato & cheese (Ruskie), sauerkraut & mushroom
-  (Z kapustą i grzybami), meat (Z mięsem), spinach (Ze szpinakiem)
+  (Z kapustą i grzybami), meat (Z mięsem), spinach & cheese (Ze szpinakiem i serem)
 - Blintzes (Naleśniki), $4.25 each: strawberry or sweet cheese
 
 ## Soups by day
