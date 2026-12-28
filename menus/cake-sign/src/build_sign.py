@@ -1,6 +1,6 @@
 # Builds ../cake-sign.html. Render with: node signpdf.js
 CHEESE=[('Cracow','Krakowski'),('Vienna','Wiedeński'),('Creamy','Kremowy'),('Poppy seed','Z makiem'),('Cherry','Z wiśnią'),('Peach','Z brzoskwinią'),('Marble','Marmurkowy'),('Danish','Duński'),('Plain','Z pudrem'),('With jello','Z galaretką'),('Chilled','Na zimno'),('New York','Chocolate-covered')]
-LAYER=[('Triple chocolate','Potrójny czekoladowy sen'),('Marcello',''),('Spartak',''),('Black & white','Metrowiec'),('Mountain','Karpatka'),('Tiramisu',''),('Mocha','Kawowe'),('3-Bit caramel','3-Bit'),('Poppy seed','Makowe przekładane'),('Royal','Królewskie'),('Honey','Miodowe'),('Honey layer','Grysikowe'),('Gingerbread','Piernikowe'),('Snickers',''),('Almond fantasy','Fantazja migdałowa'),('Carrot','Marchewkowe')]
+LAYER=[('Triple chocolate','Potrójny czekoladowy sen'),('Marcello','Marcello'),('Spartak','Spartak'),('Black & white','Metrowiec'),('Mountain','Karpatka'),('Tiramisu','Tiramisu'),('Mocha','Kawowe'),('3-Bit caramel','3-Bit'),('Poppy seed','Makowe przekładane'),('Royal','Królewskie'),('Honey','Miodowe'),('Honey layer','Grysikowe'),('Gingerbread','Piernikowe'),('Snickers','Snickers'),('Almond fantasy','Fantazja migdałowa'),('Carrot','Marchewkowe')]
 esc=lambda s:s.replace('&','&amp;')
 rows=lambda L:''.join(f'<li><span class="n">{esc(a)}</span><span class="pl">{esc(b)}</span></li>' for a,b in L)
 col=lambda imgs,h,pl,L:f'<section><div class="trio">{"".join(f'<img src="photos/{i}.png" alt="">' for i in imgs)}</div><h2>{h} <small>{pl}</small></h2><ul class="inl">{rows(L)}</ul></section>'
