@@ -3,16 +3,16 @@ CHEESE=[('Cracow','Krakowski'),('Vienna','Wiedeński'),('Creamy','Kremowy'),('Po
 LAYER=[('Triple chocolate','Potrójny czekoladowy sen'),('Marcello',''),('Spartak',''),('Black & white','Metrowiec'),('Mountain','Karpatka'),('Tiramisu',''),('Mocha','Kawowe'),('3-Bit caramel','3-Bit'),('Poppy seed','Makowe przekładane'),('Royal','Królewskie'),('Honey','Miodowe'),('Honey layer','Grysikowe'),('Gingerbread','Piernikowe'),('Snickers',''),('Almond fantasy','Fantazja migdałowa'),('Carrot','Marchewkowe')]
 esc=lambda s:s.replace('&','&amp;')
 rows=lambda L:''.join(f'<li><span class="n">{esc(a)}</span><span class="pl">{esc(b)}</span></li>' for a,b in L)
-col=lambda img,h,pl,L:f'<section><img class="hero-img" src="photos/{img}" alt=""><h2>{h} <small>{pl}</small></h2><ul class="inl">{rows(L)}</ul></section>'
+col=lambda imgs,h,pl,L:f'<section class="card"><div class="trio"><img class="l" src="photos/{imgs[0]}" alt=""><img class="r" src="photos/{imgs[2]}" alt=""><img class="c" src="photos/{imgs[1]}" alt=""></div><h2>{h}</h2><p class="sec-pl">{pl}</p><ul class="inl">{rows(L)}</ul></section>'
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Cheesecakes &amp; layer cakes: whole, half or slice</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..700,50&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="src/plates.css"><link rel="stylesheet" href="src/sign.css"></head><body>
 <div class="page"><div class="inner">
 <img class="logo-c" src="../../images/logo/logo-red.png" alt="Northside Bakery">
-<div class="band"><div><b>Whole</b><span>Cały</span></div><i></i><div><b>Half</b><span>Połówka</span></div><i></i><div><b>Slice</b><span>Kawałek</span></div></div>
+<div class="band"><p class="eyebrow">Cut fresh to order</p><div class="opts"><div><b>Whole</b><span>Cały</span></div><i></i><div><b>Half</b><span>Połówka</span></div><i></i><div><b>Slice</b><span>Kawałek</span></div></div></div>
 <div class="two">
-{col('vienna-cheesecake.webp','Cheesecakes','Serniki',CHEESE)}
-{col('honey-layer.webp','Layer cakes','Torty i ciasta',LAYER)}
+{col(('cherry-cheesecake.webp','vienna-cheesecake.webp','peach-cheesecake.webp'),'Cheesecakes','Serniki',CHEESE)}
+{col(('triple-chocolate.webp','honey-layer.webp','tiramisu.webp'),'Layer cakes','Torty i ciasta',LAYER)}
 </div>
 </div><footer><span>Northside Bakery · 149 N 8th St, Brooklyn</span><span>Smacznego!</span></footer></div></body></html>'''
 open('../cake-sign.html','w').write(html)
