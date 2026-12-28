@@ -1,17 +1,14 @@
-.top h1 { font-size:46px; }
-.hero { background:var(--red); color:var(--cream); border-radius:6px; padding:.2in .3in .22in; margin-top:.26in; text-align:center; }
-.kick { font-family:"Fraunces",serif; font-weight:600; font-variation-settings:"SOFT" 50; font-size:40px; line-height:1.05; }
-.opts { display:grid; grid-template-columns:repeat(3,1fr); gap:.2in; margin:.16in 0 .12in; }
-.opt { border:1.5px solid rgba(243,230,207,.45); border-radius:6px; padding:.14in .1in .12in; display:flex; flex-direction:column; align-items:center; }
-.opt h3 { color:var(--cream); font-size:38px; line-height:1; margin-top:10px; }
-.opt .pl { color:var(--cream); opacity:.9; font-size:19px; margin-top:2px; }
-.opt .d { font-size:16.5px; margin-top:4px; }
-.ask { font-style:italic; font-size:19px; }
-.two { margin-top:.24in; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:.45in; }
+.logo-c { display:block; width:1in; margin:0 auto; }
+.band { background:var(--red); color:var(--cream); border-radius:6px; margin-top:.14in; padding:.2in .3in; display:flex; align-items:center; justify-content:space-around; }
+.band div { text-align:center; flex:1; }
+.band b { display:block; font-family:"Fraunces",serif; font-weight:600; font-variation-settings:"SOFT" 50; font-size:62px; line-height:1; }
+.band span { display:block; font-style:italic; font-size:22px; margin-top:4px; opacity:.92; }
+.band i { width:1.5px; align-self:stretch; background:rgba(243,230,207,.45); }
+.two { margin-top:.22in; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:.45in; }
 .two section { margin-top:0; }
+.hero-img { display:block; height:1.55in; max-width:100%; object-fit:contain; margin:0 auto .1in; }
 ul.inl { list-style:none; }
 ul.inl li { display:flex; justify-content:space-between; align-items:baseline; gap:8px; padding:3px 0; border-bottom:1px solid rgba(154,27,31,.15); white-space:nowrap; }
 ul.inl li:last-child { border-bottom:0; }
-ul.inl .n { font-family:"Fraunces",serif; font-style:italic; font-weight:500; font-variation-settings:"SOFT" 50; font-size:16.5px; }
-ul.inl .pl { font-size:14.5px; }
-.foot { font-style:italic; font-size:17px; color:var(--red); margin-top:.3in; line-height:1.35; border-top:1.5px solid var(--red); padding-top:.12in; }
+ul.inl .n { font-family:"Fraunces",serif; font-style:italic; font-weight:500; font-variation-settings:"SOFT" 50; font-size:17px; }
+ul.inl .pl { font-size:15px; }
