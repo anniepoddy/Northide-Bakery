@@ -62,7 +62,4 @@ ul.g2 li, ul.g2 li:nth-last-child(-n+2), ul.g2 li:last-child { border-bottom:0 !
 .compact .two > div:first-child li .n { font-size:20px; }
 .compact .two section { margin-top:.13in; }
 .compact .top h1 { font-size:46px; }
-.inner { left:.85in; right:.85in; }
-footer { padding:0 .85in; }
-.two { gap:.45in; }
-ul.inl .n { font-size:16.5px; } ul.inl .pl { font-size:14px; } ul.inl li { gap:4px; }
+.two { column-gap:.5in; }
