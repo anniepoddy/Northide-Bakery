@@ -21,12 +21,18 @@ DAYS={
    ('Chicken cutlet','Kotlet z kury'),('Roasted chicken legs','Udka pieczone'),('Fish cutlet','Filet z ryby smażony')],
   sides=[('Potato dumplings','Kopytka'),('Mashed potatoes','Ziemniaki puree'),('Red potatoes','Ziemniaki czerwone'),('Roasted carrots','Marchewka pieczona'),('Broccoli','Brokuły')],
   deli=[]),
+ 'monday-dec-28':dict(base='monday',date='December 28',compact=True,
+  mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Roasted chicken legs','Udka pieczone'),
+   ('Chinese-style chicken','Kurczak po chińsku'),('Chicken with broccoli','Kurczak z brokułami'),('Pork loin in gravy','Schab w sosie'),
+   ('Meatballs in tomato sauce','Pulpety w sosie pomidorowym')],
+  sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły'),('Mixed vegetables','Warzywa')], deli=[]),
 }
 def li(a,b): return f'<li><span class="n">{E(a)}</span><span class="pl">{E(b)}</span></li>'
-def build(day,d):
+def build(key,d):
+    day=d.get('base',key); date=d.get('date','')
     deli=('<p class="deli"><b>From the deli, by the pound:</b> '+' · '.join(f'{E(a)} <i>{E(b)}</i>' for a,b in d['deli'])+'</p>') if d['deli'] else ''
-    body=f'''<div class="page"><div class="inner">
-<header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><p class="day">{day.title()}</p><h1>Hot bar</h1><p class="sub">Obiady na {PL[day]} · Polish home cooking</p></div><div class="perlb"><b>$10.50</b><span>per lb</span><em>mix &amp; match</em></div></header>
+    body=f'''<div class="page{' compact' if d.get('compact') else ''}"><div class="inner">
+<header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><p class="day">{day.title()}{(" · "+date) if date else ""}</p><h1>Hot bar</h1><p class="sub">Obiady na {PL[day]} · Polish home cooking</p></div><div class="perlb"><b>$10.50</b><span>per lb</span><em>mix &amp; match</em></div></header>
 <div class="two">
 <div>
 <section><h2>Mains <small>Dania główne</small></h2><p class="note">Mix and match. We weigh it at the register.</p><ul>{''.join(li(*m) for m in d['mains']+[BIGOS])}</ul></section>
@@ -46,7 +52,7 @@ def build(day,d):
 </div></div>
 </div><footer><span>Northside Bakery · 149 N 8th St, Brooklyn</span><span>While it lasts · Smacznego!</span></footer></div>'''
     css=open(os.path.join(HERE,'plates.css')).read()+open(os.path.join(HERE,'hotbar.css')).read()
-    open(os.path.join(OUT,day+'.html'),'w').write(f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{day.title()} hot bar · Northside Bakery</title>
+    open(os.path.join(OUT,key+'.html'),'w').write(f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{day.title()} hot bar · Northside Bakery</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..700,50&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
 <style>{css}</style></head><body>{body}</body></html>''')
 for day,d in DAYS.items(): build(day,d)
