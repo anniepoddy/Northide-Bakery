@@ -33,3 +33,7 @@ ul.inl .pl { font-size:15.5px; }
 .trio { display:flex; align-items:flex-end; gap:.14in; height:auto; margin:0 0 .18in; }
 .trio img, .trio img:nth-child(2) { width:0; height:auto; max-height:none; min-width:0; }
 .trio { justify-content:space-between; gap:.05in; } .trio img, .trio img:nth-child(2) { flex:none !important; width:auto; height:.82in; }
+.topdood { margin-left:auto; display:flex; align-items:center; gap:.12in; }
+.topdood img { height:.85in; width:auto; }
+.dband { position:absolute; left:0; right:0; bottom:-.06in; display:flex; justify-content:space-between; align-items:flex-end; }
+.dband img { height:.62in; width:auto; }
