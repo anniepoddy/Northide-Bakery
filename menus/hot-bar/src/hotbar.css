@@ -58,3 +58,7 @@ ul.g2 li, ul.g2 li:nth-last-child(-n+2), ul.g2 li:last-child { border-bottom:0 !
 .deli { font-size:15.5px; line-height:1.35; margin-top:8px; } .deli b { color:var(--red); font-weight:600; } .deli i { color:var(--red); }
 .compact ul li { padding:3px 0 4px; }
 .compact .two section { margin-top:.16in; }
+.compact ul li { padding:2px 0 3px; }
+.compact .two > div:first-child li .n { font-size:20px; }
+.compact .two section { margin-top:.13in; }
+.compact .top h1 { font-size:46px; }

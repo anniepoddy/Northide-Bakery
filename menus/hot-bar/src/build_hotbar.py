@@ -23,7 +23,7 @@ DAYS={
   deli=[]),
  'monday-dec-28':dict(base='monday',date='December 28',compact=True,
   mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Roasted chicken legs','Udka pieczone'),
-   ('Chicken with vegetables','Kurczak z warzywami'),('Chicken with broccoli','Kurczak z brokułami'),('Beef stew','Gulasz wołowy'),
+   ('Chicken with vegetables','Kurczak z warzywami'),('Chicken with broccoli','Kurczak z brokułami'),('Pork loin in gravy','Schab w sosie'),('Beef stew','Gulasz wołowy'),
    ('Meatballs in tomato sauce','Pulpety w sosie pomidorowym')],
   sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły')], deli=[]),
 }
