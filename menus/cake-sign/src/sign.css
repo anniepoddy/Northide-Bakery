@@ -20,3 +20,12 @@ ul.inl .pl { font-size:15.5px; }
 .trio img:nth-child(2) { max-height:1.7in; }
 .trio { height:1.75in; }
 .trio { height:1.5in; } .two { margin-top:.22in; } .trio img { max-height:1.15in; } .trio img:nth-child(2) { max-height:1.5in; }
+.top { border-bottom:0; padding-bottom:0; }
+.top h1 { font-size:64px; }
+.buy { margin-top:.16in; border-top:2px solid var(--red); border-bottom:2px solid var(--red); padding:.1in 0 .12in; text-align:center; }
+.buy .lab { font-variant:all-small-caps; letter-spacing:.12em; font-weight:600; font-size:17px; color:var(--ink); }
+.buy ul { list-style:none; display:flex; justify-content:center; align-items:baseline; gap:.28in; margin-top:2px; }
+.buy b { display:block; font-family:"Fraunces",serif; font-weight:600; font-variation-settings:"SOFT" 50; color:var(--red); font-size:34px; line-height:1.05; }
+.buy span { display:block; font-style:italic; color:var(--red); font-size:16px; }
+.buy .dot { font-family:"Fraunces",serif; color:var(--red); font-size:34px; align-self:flex-start; line-height:1.05; }
+.trio { height:1.2in; margin-bottom:.14in; } .trio img { max-height:.95in; } .trio img:nth-child(2) { max-height:1.2in; } .two { margin-top:.2in; } .top h1 { font-size:58px; } ul.inl li { padding:4px 0; }

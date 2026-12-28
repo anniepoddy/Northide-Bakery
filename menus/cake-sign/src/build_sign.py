@@ -8,7 +8,8 @@ html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Chees
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..700,50&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="src/plates.css"><link rel="stylesheet" href="src/sign.css"></head><body>
 <div class="page"><div class="inner">
-<header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><h1>Whole, half or slice</h1><p class="sub">Cały, połówka albo kawałek</p></div></header>
+<header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><h1>Cakes</h1><p class="sub">Ciasta · Polish home baking</p></div></header>
+<div class="buy"><p class="lab">Every cake comes</p><ul><li><b>Whole</b><span>Całe</span></li><li class="dot">·</li><li><b>Half</b><span>Połowa</span></li><li class="dot">·</li><li><b>By the slice</b><span>Na kawałki</span></li></ul></div>
 <div class="two">
 {col(('marble-cheesecake','vienna-cheesecake','plain-cheesecake'),'Cheesecakes','Serniki',CHEESE)}
 {col(('spartak','triple-chocolate','royal'),'Layer cakes','Torty i ciasta',LAYER)}
