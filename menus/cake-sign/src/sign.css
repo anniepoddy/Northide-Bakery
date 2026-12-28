@@ -19,3 +19,4 @@ ul.inl .pl { font-size:15.5px; }
 .trio img { max-height:1.3in; }
 .trio img:nth-child(2) { max-height:1.7in; }
 .trio { height:1.75in; }
+.trio { height:1.5in; } .two { margin-top:.22in; } .trio img { max-height:1.15in; } .trio img:nth-child(2) { max-height:1.5in; }
