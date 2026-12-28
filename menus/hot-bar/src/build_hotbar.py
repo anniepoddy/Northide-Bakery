@@ -16,16 +16,16 @@ DAYS={
   mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Roasted chicken legs','Udka pieczone'),
    ('Chinese-style chicken','Kurczak po chińsku'),('Chicken with broccoli','Kurczak z brokułami'),('Pork loin in gravy','Schab w sosie')],
   sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły')], deli=[]),
- 'tuesday':dict(
+ 'tuesday':dict(compact=True,
   mains=[('Slow-cooked pork','Karkówka'),('Pork patty','Kotlet mielony'),('Chicken breast with spinach','Pierś ze szpinakiem'),
    ('Chicken cutlet','Kotlet z kury'),('Roasted chicken legs','Udka pieczone'),('Fish cutlet','Filet z ryby smażony')],
   sides=[('Potato dumplings','Kopytka'),('Mashed potatoes','Ziemniaki puree'),('Red potatoes','Ziemniaki czerwone'),('Roasted carrots','Marchewka pieczona'),('Broccoli','Brokuły')],
   deli=[]),
  'monday-dec-28':dict(base='monday',date='December 28',compact=True,
   mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Roasted chicken legs','Udka pieczone'),
-   ('Chinese-style chicken','Kurczak po chińsku'),('Chicken with broccoli','Kurczak z brokułami'),('Pork loin in gravy','Schab w sosie'),
+   ('Chicken with vegetables','Kurczak z warzywami'),('Chicken with broccoli','Kurczak z brokułami'),('Beef stew','Gulasz wołowy'),
    ('Meatballs in tomato sauce','Pulpety w sosie pomidorowym')],
-  sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły'),('Mixed vegetables','Warzywa')], deli=[]),
+  sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły')], deli=[]),
 }
 def li(a,b): return f'<li><span class="n">{E(a)}</span><span class="pl">{E(b)}</span></li>'
 def build(key,d):
@@ -47,7 +47,7 @@ def build(key,d):
 <section><h2>Salads <small>Surówki</small></h2><p class="note">The same five, every day.</p><ul class="g2">{''.join(li(*x) for x in SALADS)}</ul></section>
 <section><h2>Sides <small>Dodatki</small></h2><ul class="g2">{''.join(li(*x) for x in d['sides'])}</ul>{deli}</section>
 <section><h2>Pierogi <small>1.95 each</small></h2><p class="note">Flavors rotate. Ask what's out today.</p><ul class="inl">
-{li('Potato & cheese','Ruskie')}{li('Sauerkraut & mushroom','Z kapustą i grzybami')}{li('Meat','Z mięsem')}{li('Spinach & cheese','Ze szpinakiem i serem')}
+{li('Potato & cheese','Ruskie')}{li('Sauerkraut & mushroom','Z kapustą i grzybami')}{li('Meat','Z mięsem')}{li('Spinach & cheese','Ze szpinakiem i serem')}{li('Blueberry','Z jagodami')}
 </ul></section>
 </div></div>
 </div><footer><span>Northside Bakery · 149 N 8th St, Brooklyn</span><span>While it lasts · Smacznego!</span></footer></div>'''
