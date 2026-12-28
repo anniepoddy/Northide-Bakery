@@ -9,7 +9,7 @@ html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Chees
 <link rel="stylesheet" href="src/plates.css"><link rel="stylesheet" href="src/sign.css"></head><body>
 <div class="page"><div class="inner">
 <header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><h1>Cakes</h1><p class="sub">Ciasta · Polish home baking</p></div></header>
-<div class="buy"><p class="lab">Every cake comes</p><ul><li><b>Whole</b><span>Całe</span></li><li class="dot">·</li><li><b>Half</b><span>Połowa</span></li><li class="dot">·</li><li><b>By the slice</b><span>Na kawałki</span></li></ul></div>
+<div class="buy"><ul><li><b>Whole</b><span>Całe</span></li><li class="dot">·</li><li><b>Half</b><span>Połowa</span></li><li class="dot">·</li><li><b>By the slice</b><span>Na kawałki</span></li></ul></div>
 <div class="two">
 {col(('marble-cheesecake','vienna-cheesecake','plain-cheesecake'),'Cheesecakes','Serniki',CHEESE)}
 {col(('spartak','triple-chocolate','royal'),'Layer cakes','Torty i ciasta',LAYER)}
