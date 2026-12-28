@@ -43,7 +43,7 @@ def build(key,d):
 <div class="two">
 <div>
 <section><h2>Mains <small>Dania główne</small></h2><p class="note">Mix and match. We weigh it at the register.</p><ul>{''.join(li(*m) for m in d['mains']+[BIGOS])}</ul></section>
-<section><h2>Stuffed cabbage</h2><p class="plh">Gołąbki</p><ul>
+<section><h2>Stuffed cabbage <small>5.50 each</small></h2><p class="plh">Gołąbki</p><ul>
 {''.join(li(*x) for x in d.get('golabki',GOLABKI))}
 </ul></section>
 {'' if d.get('blintz_right') else BLZ}

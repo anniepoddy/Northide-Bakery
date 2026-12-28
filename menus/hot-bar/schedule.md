@@ -7,7 +7,7 @@ Use this when making the menu for each day.
 - Hot bar price: $10.50 per lb, mix and match
 - Soup: medium 16 oz $4.50, large 32 oz $8.75
 - Mains: Hunter's stew (Bigos: sauerkraut, cabbage & pork)
-- Stuffed cabbage (Gołąbki), two kinds (no "every day" label on the menu):
+- Stuffed cabbage (Gołąbki), $5.50 per piece, two kinds (no "every day" label on the menu):
   - Meat & rice, in tomato sauce (z mięsem i ryżem)
   - Buckwheat & mushroom, in mushroom sauce (z kaszą i grzybami)
 - Salads (the same five every day): beet (Buraczki), carrot (Surówka z marchewki),

@@ -204,7 +204,7 @@
     { "name": "Slow-cooked pork in gravy", "polish": "Karkówka", "category": "hot", "group": "mains", "description": "Pork simmered with onions in rich gravy.", "days": ["mon", "thu", "sat"] },
     { "name": "Fried fish fillet", "category": "hot", "group": "mains", "description": "Breaded fish, fried golden and crispy.", "days": ["tue", "fri"] },
     { "name": "Greek-style fish", "polish": "Ryba po grecku", "category": "hot", "group": "mains", "description": "Fish under carrots, onions and tomato sauce.", "days": ["fri"] },
-    { "name": "Stuffed cabbage rolls", "polish": "Gołąbki", "category": "hot", "group": "mains", "description": "Pork and rice in cabbage, with tomato sauce.", "days": ["tue", "thu"] },
+    { "name": "Stuffed cabbage rolls", "polish": "Gołąbki", "category": "hot", "group": "mains", "description": "Pork and rice in cabbage, with tomato sauce.", "days": ["tue", "thu"], "price": "$5.50 each" },
     { "name": "Kielbasa with onions", "polish": "Kiełbasa z cebulą", "category": "hot", "group": "mains", "description": "Polish kielbasa with golden onions.", "days": "daily" },
     { "name": "Penne with spinach and feta", "category": "hot", "group": "mains", "description": "Penne tossed with spinach and feta.", "days": ["wed", "sat"] },
     { "name": "Mashed potatoes", "category": "hot", "group": "sides", "description": "Creamy, with butter and milk.", "days": "daily" },
