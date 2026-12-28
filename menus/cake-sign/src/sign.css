@@ -30,3 +30,6 @@ ul.inl .pl { font-size:15.5px; }
 .buy .dot { font-family:"Fraunces",serif; color:var(--red); font-size:34px; align-self:flex-start; line-height:1.05; }
 .trio { height:1.2in; margin-bottom:.14in; } .trio img { max-height:.95in; } .trio img:nth-child(2) { max-height:1.2in; } .two { margin-top:.2in; } .top h1 { font-size:58px; } ul.inl li { padding:4px 0; }
 .buy { padding:.12in 0 .12in; }
+.trio { display:flex; align-items:flex-end; gap:.14in; height:auto; margin:0 0 .18in; }
+.trio img, .trio img:nth-child(2) { width:0; height:auto; max-height:none; min-width:0; }
+.trio { justify-content:space-between; gap:.05in; } .trio img, .trio img:nth-child(2) { flex:none !important; width:auto; height:.82in; }
