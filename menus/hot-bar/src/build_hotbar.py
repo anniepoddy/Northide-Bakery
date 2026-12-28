@@ -49,7 +49,7 @@ def build(key,d):
 {'' if d.get('blintz_right') else BLZ}
 </div>
 <div>
-<section><h2>Soup of the day <small>Zupa dnia</small></h2><div class="soupprice"><span>Small <b>4.25</b></span><span>Large <b>7.95</b></span></div><ul class="g2">{''.join(li(*m) for m in SOUPS[day])}</ul></section>
+<section><h2>Soup of the day <small>Zupa dnia</small></h2><div class="soupprice"><span>Medium 16 oz <b>4.50</b></span><span>Large 32 oz <b>8.75</b></span></div><ul class="g2">{''.join(li(*m) for m in SOUPS[day])}</ul></section>
 <section><h2>Salads <small>Surówki</small></h2><ul class="g2">{''.join(li(*x) for x in d.get('salads',SALADS))}</ul></section>
 <section><h2>Sides <small>Dodatki</small></h2><ul class="g2">{''.join(li(*x) for x in d['sides'])}</ul>{deli}</section>
 <section><h2>Pierogi <small>1.95 each</small></h2><ul class="inl">
