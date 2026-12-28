@@ -50,9 +50,9 @@ def build(key,d):
 </div>
 <div>
 <section><h2>Soup of the day <small>Zupa dnia</small></h2><div class="soupprice"><span>Small <b>4.25</b></span><span>Large <b>7.95</b></span></div><ul class="g2">{''.join(li(*m) for m in SOUPS[day])}</ul></section>
-<section><h2>Salads <small>Surówki</small></h2>{'' if d.get('salads') else '<p class="note">The same five, every day.</p>'}<ul class="g2">{''.join(li(*x) for x in d.get('salads',SALADS))}</ul></section>
+<section><h2>Salads <small>Surówki</small></h2><ul class="g2">{''.join(li(*x) for x in d.get('salads',SALADS))}</ul></section>
 <section><h2>Sides <small>Dodatki</small></h2><ul class="g2">{''.join(li(*x) for x in d['sides'])}</ul>{deli}</section>
-<section><h2>Pierogi <small>1.95 each</small></h2><p class="note">Flavors rotate. Ask what's out today.</p><ul class="inl">
+<section><h2>Pierogi <small>1.95 each</small></h2><ul class="inl">
 {''.join(li(*x) for x in PIEROGI if x[0] not in d.get('pierogi_skip',[]))}
 </ul></section>
 {BLZ if d.get('blintz_right') else ''}
