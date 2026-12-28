@@ -21,16 +21,19 @@ DAYS={
    ('Chicken cutlet','Kotlet z kury'),('Roasted chicken legs','Udka pieczone'),('Fish cutlet','Filet z ryby smażony')],
   sides=[('Potato dumplings','Kopytka'),('Mashed potatoes','Ziemniaki puree'),('Red potatoes','Ziemniaki czerwone'),('Roasted carrots','Marchewka pieczona'),('Broccoli','Brokuły')],
   deli=[]),
- 'monday-dec-28':dict(base='monday',date='December 28',compact=True,
+ 'monday-dec-28':dict(base='monday',date='December 28',compact=True,blintz_right=True,
   mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Roasted chicken legs','Udka pieczone'),
    ('Chicken with vegetables','Kurczak z warzywami'),('Chicken with broccoli','Kurczak z brokułami'),('Pork loin in gravy','Schab w sosie'),('Beef stew','Gulasz wołowy'),
-   ('Meatballs in tomato sauce','Pulpety w sosie pomidorowym')],
+   ('Meatballs in tomato sauce','Pulpety w sosie pomidorowym'),('Kielbasa','Kiełbasa')],
   sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły')], deli=[]),
 }
+BLZ=None
 def li(a,b): return f'<li><span class="n">{E(a)}</span><span class="pl">{E(b)}</span></li>'
 def build(key,d):
     day=d.get('base',key); date=d.get('date','')
     deli=('<p class="deli"><b>From the deli, by the pound:</b> '+' · '.join(f'{E(a)} <i>{E(b)}</i>' for a,b in d['deli'])+'</p>') if d['deli'] else ''
+    global BLZ
+    BLZ=f"""<section><h2>Blintzes <small>Naleśniki · 4.25 each</small></h2><ul>{li('Strawberry or sweet cheese','Z truskawkami lub z serem na słodko')}</ul></section>"""
     body=f'''<div class="page{' compact' if d.get('compact') else ''}"><div class="inner">
 <header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><p class="day">{day.title()}{(" · "+date) if date else ""}</p><h1>Hot bar</h1><p class="sub">Obiady na {PL[day]} · Polish home cooking</p></div><div class="perlb"><b>$10.50</b><span>per lb</span><em>mix &amp; match</em></div></header>
 <div class="two">
@@ -40,7 +43,7 @@ def build(key,d):
 {li('Meat & rice','In tomato sauce · Z mięsem i ryżem')}
 {li('Buckwheat & mushroom','In mushroom sauce · Z kaszą i grzybami')}
 </ul></section>
-<section><h2>Blintzes <small>Naleśniki · 4.25 each</small></h2><ul>{li('Strawberry or sweet cheese','Z truskawkami lub z serem na słodko')}</ul></section>
+{'' if d.get('blintz_right') else BLZ}
 </div>
 <div>
 <section><h2>Soup of the day <small>Zupa dnia</small></h2><div class="soupprice"><span>Small <b>4.25</b></span><span>Large <b>7.95</b></span></div><ul class="g2">{''.join(li(*m) for m in SOUPS[day])}</ul></section>
@@ -49,6 +52,7 @@ def build(key,d):
 <section><h2>Pierogi <small>1.95 each</small></h2><p class="note">Flavors rotate. Ask what's out today.</p><ul class="inl">
 {li('Potato & cheese','Ruskie')}{li('Sauerkraut & mushroom','Z kapustą i grzybami')}{li('Meat','Z mięsem')}{li('Spinach & cheese','Ze szpinakiem i serem')}{li('Blueberry','Z jagodami')}
 </ul></section>
+{BLZ if d.get('blintz_right') else ''}
 </div></div>
 </div><footer><span>Northside Bakery · 149 N 8th St, Brooklyn</span><span>While it lasts · Smacznego!</span></footer></div>'''
     css=open(os.path.join(HERE,'plates.css')).read()+open(os.path.join(HERE,'hotbar.css')).read()
