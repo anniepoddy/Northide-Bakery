@@ -21,13 +21,16 @@ DAYS={
    ('Chicken cutlet','Kotlet z kury'),('Roasted chicken legs','Udka pieczone'),('Fish cutlet','Filet z ryby smażony')],
   sides=[('Potato dumplings','Kopytka'),('Mashed potatoes','Ziemniaki puree'),('Red potatoes','Ziemniaki czerwone'),('Roasted carrots','Marchewka pieczona'),('Broccoli','Brokuły')],
   deli=[]),
- 'monday-dec-28':dict(base='monday',date='December 28',compact=True,blintz_right=True,
+ 'monday-dec-28':dict(base='monday',date='December 28',blintz_right=True,
+  golabki=[('Meat & rice','In tomato sauce · Z mięsem i ryżem')],
+  salads=[('Sauerkraut salad','Kapusta kiszona'),('Carrot salad','Surówka z marchewki')],
   mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Roasted chicken legs','Udka pieczone'),
    ('Chicken with vegetables','Kurczak z warzywami'),('Chicken with broccoli','Kurczak z brokułami'),('Pork loin in gravy','Schab w sosie'),('Beef stew','Gulasz wołowy'),
    ('Meatballs in tomato sauce','Pulpety w sosie pomidorowym'),('Kielbasa','Kiełbasa')],
   sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły')], deli=[]),
 }
 BLZ=None
+GOLABKI=[('Meat & rice','In tomato sauce · Z mięsem i ryżem'),('Buckwheat & mushroom','In mushroom sauce · Z kaszą i grzybami')]
 def li(a,b): return f'<li><span class="n">{E(a)}</span><span class="pl">{E(b)}</span></li>'
 def build(key,d):
     day=d.get('base',key); date=d.get('date','')
@@ -40,14 +43,13 @@ def build(key,d):
 <div>
 <section><h2>Mains <small>Dania główne</small></h2><p class="note">Mix and match. We weigh it at the register.</p><ul>{''.join(li(*m) for m in d['mains']+[BIGOS])}</ul></section>
 <section><h2>Stuffed cabbage</h2><p class="plh">Gołąbki</p><ul>
-{li('Meat & rice','In tomato sauce · Z mięsem i ryżem')}
-{li('Buckwheat & mushroom','In mushroom sauce · Z kaszą i grzybami')}
+{''.join(li(*x) for x in d.get('golabki',GOLABKI))}
 </ul></section>
 {'' if d.get('blintz_right') else BLZ}
 </div>
 <div>
 <section><h2>Soup of the day <small>Zupa dnia</small></h2><div class="soupprice"><span>Small <b>4.25</b></span><span>Large <b>7.95</b></span></div><ul class="g2">{''.join(li(*m) for m in SOUPS[day])}</ul></section>
-<section><h2>Salads <small>Surówki</small></h2><p class="note">The same five, every day.</p><ul class="g2">{''.join(li(*x) for x in SALADS)}</ul></section>
+<section><h2>Salads <small>Surówki</small></h2>{'' if d.get('salads') else '<p class="note">The same five, every day.</p>'}<ul class="g2">{''.join(li(*x) for x in d.get('salads',SALADS))}</ul></section>
 <section><h2>Sides <small>Dodatki</small></h2><ul class="g2">{''.join(li(*x) for x in d['sides'])}</ul>{deli}</section>
 <section><h2>Pierogi <small>1.95 each</small></h2><p class="note">Flavors rotate. Ask what's out today.</p><ul class="inl">
 {li('Potato & cheese','Ruskie')}{li('Sauerkraut & mushroom','Z kapustą i grzybami')}{li('Meat','Z mięsem')}{li('Spinach & cheese','Ze szpinakiem i serem')}{li('Blueberry','Z jagodami')}
