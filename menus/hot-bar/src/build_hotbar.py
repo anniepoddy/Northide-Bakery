@@ -14,7 +14,7 @@ PL={'monday':'poniedziałek','tuesday':'wtorek','wednesday':'środę','thursday'
 DAYS={
  'monday':dict(
   mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Roasted chicken legs','Udka pieczone'),
-   ('Chinese-style chicken','Kurczak po chińsku'),('Chicken with broccoli','Kurczak z brokułami'),('Pork loin in gravy','Schab w sosie')],
+   ('Chinese-style chicken','Kurczak po chińsku'),('Creamy chicken with broccoli','Kurczak z brokułami w sosie śmietanowym'),('Pork loin in gravy','Schab w sosie')],
   sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły')], deli=[]),
  'tuesday':dict(compact=True,
   mains=[('Slow-cooked pork','Karkówka'),('Pork patty','Kotlet mielony'),('Chicken breast with spinach','Pierś ze szpinakiem'),
@@ -25,7 +25,7 @@ DAYS={
   golabki=[('Meat & rice','In tomato sauce · Z mięsem i ryżem')],
   pierogi_skip=['Spinach & cheese'],
   mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Roasted chicken legs','Udka pieczone'),
-   ('Chicken with vegetables','Kurczak z warzywami'),('Chicken with broccoli','Kurczak z brokułami'),('Pork loin in gravy','Schab w sosie'),('Beef stew','Gulasz wołowy'),
+   ('Chicken with vegetables','Kurczak z warzywami'),('Creamy chicken with broccoli','Kurczak z brokułami w sosie śmietanowym'),('Pork loin in gravy','Schab w sosie'),('Beef stew','Gulasz wołowy'),
    ('Meatballs in tomato sauce','Pulpety w sosie pomidorowym'),('Kielbasa','Kiełbasa')],
   sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły')], deli=[]),
 }
