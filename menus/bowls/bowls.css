@@ -22,3 +22,6 @@ h2 { font-size:38px; line-height:1.05; }
 .pl { font-style:italic; color:var(--blue); font-size:19px; margin-top:2px; }
 .inc { font-size:21px; line-height:1.3; margin-top:6px; }
 footer { position:absolute; left:0; right:0; bottom:0; height:.55in; background:var(--blue); color:var(--gold); display:flex; align-items:center; justify-content:space-between; padding:0 .65in; font-variant:all-small-caps; letter-spacing:.12em; font-size:15px; font-weight:600; }
+.bowls li { padding:.16in 0; }
+.salads { margin-top:.1in; padding-top:.12in; border-top:2px solid var(--blue); font-size:20px; text-align:center; }
+.salads b { font-variant:all-small-caps; letter-spacing:.12em; color:var(--blue); margin-right:10px; }
