@@ -46,10 +46,10 @@ def build(key,d):
     global BLZ
     BLZ=f"""<section><h2>Blintzes <small>Naleśniki · 4.25 each</small></h2><ul>{li('Strawberry or sweet cheese','Z truskawkami lub z serem na słodko')}</ul></section>"""
     body=f'''<div class="page{' compact' if d.get('compact') else ''}{' tight' if d.get('tight') else ''}"><div class="inner">
-<header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><p class="day">{day.title()}{(" · "+date) if date else ""}</p><h1>Hot bar</h1><p class="sub">Obiady na {PL[day]} · Polish home cooking</p></div><div class="perlb"><b>$10.95</b><span>per lb</span><em>mix &amp; match</em></div></header>
+<header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><p class="day">{day.title()}{(" · "+date) if date else ""}</p><h1>Hot bar</h1><p class="sub">Obiady na {PL[day]} · Polish home cooking</p></div><div class="perlb"><b>$10.95</b><span>per lb</span><em>build a plate</em></div></header>
 <div class="two">
 <div>
-<section><h2>Mains <small>Dania główne</small></h2><p class="note">Mix and match. We weigh it at the register.</p><ul>{''.join(li(*m) for m in d['mains']+[BIGOS])}</ul></section>
+<section><h2>Mains <small>Dania główne</small></h2><p class="note">Build a plate by the pound. Pierogi, pastries, gołąbki and blintzes are sold by the piece.</p><ul>{''.join(li(*m) for m in d['mains']+[BIGOS])}</ul></section>
 <section><h2>Stuffed cabbage <small>5.50 each</small></h2><p class="plh">Gołąbki</p><ul>
 {''.join(li(*x) for x in d.get('golabki',GOLABKI))}
 </ul></section>
@@ -62,7 +62,7 @@ def build(key,d):
 <section><h2>Pierogi <small>1.95 each</small></h2><ul class="inl">
 {''.join(li(*x) for x in PIEROGI if x[0] not in d.get('pierogi_skip',[]))}
 </ul></section>
-{(f'<section><h2>Savory pastries <small>Przekąski</small></h2><ul class="inl">'+''.join(li(*x) for x in d['extras'])+'</ul></section>') if d.get('extras') else ''}
+{(f'<section><h2>Savory pastries <small>by the piece</small></h2><ul class="inl">'+''.join(li(*x) for x in d['extras'])+'</ul></section>') if d.get('extras') else ''}
 {BLZ if d.get('blintz_right') else ''}
 </div></div>
 </div><footer><span>Northside Bakery · 149 N 8th St, Brooklyn</span><span>While it lasts · Smacznego!</span></footer></div>'''
