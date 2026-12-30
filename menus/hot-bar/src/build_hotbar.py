@@ -30,7 +30,7 @@ DAYS={
   sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły')], deli=[]),
  'wednesday-dec-30':dict(base='wednesday',date='December 30',compact=True,tight=True,
   golabki=[('Meat & rice','In tomato sauce · Z mięsem i ryżem')],
-  mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Pork patty','Kotlet mielony'),
+  mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Polish meat patty','Kotlet mielony'),
    ('Chicken roll in spinach sauce','Roladka z kurczaka w sosie szpinakowym'),('Creamy chicken pasta with vegetables','Makaron z kurczakiem i warzywami'),('Chicken with vegetables','Kurczak z warzywami'),('Beef stew','Gulasz wołowy'),
    ('Kielbasa with onions','Kiełbasa z cebulą'),('Kielbasa with vegetables','Kiełbasa z warzywami'),('Kielbasa stew','Gulasz z kiełbasą')],
   extras=[('Meat pastries','Paszteciki z mięsem'),('Croquettes','Krokiety')],
