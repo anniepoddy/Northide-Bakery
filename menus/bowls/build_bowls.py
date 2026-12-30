@@ -5,7 +5,7 @@ PLATES=[
  ('Polish Plate','Talerz polski','Sautéed kielbasa, pierogi and a stuffed cabbage roll with your choice of salad',('pick','Our top pick')),
  ('Pierogi Sampler','Pierogi mieszane','Six assorted handmade pierogi with fried onions, sour cream and your choice of salad',None),
  ('Kielbasa & Pickle','Kiełbasa z ogórkiem','Sautéed kielbasa with onions, buttery mashed potatoes and house-made pickles',None),
- ('Cutlet Plate','Kotlet','Breaded chicken or fish cutlet, two scoops of mashed potatoes and your choice of salad',None),
+ ('Cutlet Plate','Kotlet','Breaded chicken or fish cutlet with mashed potatoes or rice and your choice of salad',None),
  ('Protein Plate','Kurczak z ryżem','Seasoned chicken with rice, our daily roasted vegetable and a side salad',('leaf',LEAF+' Heart-healthy')),
  ('Build Your Own Plate','Talerz na wagę','Fill a plate with your favorites from the hot food bar. Offerings change daily.',None),
 ]
