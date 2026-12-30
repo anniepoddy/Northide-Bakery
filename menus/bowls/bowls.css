@@ -1,31 +1,31 @@
 @page { size: letter; margin: 0; }
-:root { --blue:#1e5450; --gold:#c9a24a; --cream:#f8f0df; --ink:#2b1d1e; }
+:root { --blue:#1e5450; --ink:#2b1d1e; --cream:#f8f0df; }
 * { box-sizing:border-box; margin:0; padding:0; }
 body { font-family:"EB Garamond",serif; color:var(--ink); background:#ddd; }
-.page { width:8.5in; height:11in; background:var(--cream); margin:0 auto; padding:.5in .6in .4in; display:flex; flex-direction:column; overflow:hidden; }
-header { display:flex; align-items:flex-end; gap:.22in; padding-bottom:.14in; border-bottom:1.5px solid var(--blue); }
-.logo { width:.95in; margin-bottom:2px; }
-h1,h2,.big,.pr { font-family:"Fraunces",serif; font-variation-settings:"SOFT" 50; color:var(--blue); font-weight:600; }
-h1 { font-size:58px; line-height:.95; letter-spacing:-.01em; }
-.sub { font-style:italic; font-size:19px; color:var(--blue); margin-top:4px; }
-.pr { margin-left:auto; font-size:34px; line-height:1; text-align:right; }
-.pr small { display:block; font-family:"EB Garamond",serif; font-weight:600; font-variant:all-small-caps; letter-spacing:.14em; font-size:16px; margin-top:4px; }
-main { flex:1; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(3,1fr); column-gap:.35in; row-gap:.2in; padding:.24in 0 .2in; }
-article { display:flex; flex-direction:column; }
-.ph { height:1.85in; background-size:cover; border-radius:3px; }
-h2 { font-size:25px; line-height:1.1; margin-top:.11in; }
-.pl { font-style:italic; color:var(--blue); font-size:16px; }
-.d { font-size:16.5px; line-height:1.3; margin-top:3px; }
-.info { border:1.5px solid var(--blue); padding:.2in .24in; justify-content:center; }
-.info h3 { font-variant:all-small-caps; letter-spacing:.14em; font-size:16px; color:var(--blue); font-weight:700; }
-.info h3 + * { margin-top:2px; }
-.info .d + h3 { margin-top:.16in; padding-top:.14in; border-top:1px solid rgba(30,84,80,.3); }
-.big { font-size:38px; line-height:1.05; }
-.big span { font-family:"EB Garamond",serif; font-weight:500; font-size:19px; }
-footer { display:flex; justify-content:space-between; border-top:1.5px solid var(--blue); padding-top:.1in; font-variant:all-small-caps; letter-spacing:.14em; font-size:14px; font-weight:600; color:var(--blue); }
-main { grid-template-rows:repeat(3,auto); align-content:space-between; min-height:0; row-gap:.14in; padding:.2in 0 .14in; }
-.ph { height:1.62in; }
-h2 { font-size:23px; margin-top:.08in; }
-.d { font-size:15.5px; line-height:1.28; }
-.info { padding:.16in .24in; }
-.big { font-size:32px; }
+.page { width:8.5in; height:11in; background:var(--cream); margin:0 auto; padding:.4in; }
+.frame { height:100%; border:1.5px solid var(--blue); outline:.5px solid var(--blue); outline-offset:-6px; padding:.42in .8in .3in; display:flex; flex-direction:column; text-align:center; }
+.logo { width:1.05in; }
+h1,h2 { font-family:"Fraunces",serif; font-variation-settings:"SOFT" 50; font-weight:600; color:var(--blue); }
+h1 { font-size:66px; line-height:1; margin-top:.08in; letter-spacing:-.005em; }
+.sub { font-style:italic; font-size:22px; color:var(--blue); margin-top:2px; }
+.pr { margin:.18in auto 0; padding:.09in 0; border-top:1px solid var(--blue); border-bottom:1px solid var(--blue); width:4.3in; display:flex; flex-direction:column; gap:1px; }
+.pr span { font-style:italic; font-size:17px; }
+.pr b { font-variant:all-small-caps; letter-spacing:.16em; font-size:20px; color:var(--blue); font-weight:700; }
+ul { list-style:none; flex:1; display:flex; flex-direction:column; justify-content:space-evenly; padding:.1in 0; }
+h2 { font-size:30px; line-height:1.1; }
+.pl { font-style:italic; color:var(--blue); font-size:18px; }
+.d { font-size:19px; line-height:1.3; margin:3px auto 0; max-width:5.2in; }
+.salads h3 { font-variant:all-small-caps; letter-spacing:.16em; font-size:18px; color:var(--blue); font-weight:700; }
+.salads p { font-size:19px; }
+.salads::before { content:"✦"; display:block; color:var(--blue); font-size:12px; margin-bottom:.08in; }
+footer { margin-top:.22in; padding-top:.1in; border-top:1px solid var(--blue); font-variant:all-small-caps; letter-spacing:.14em; font-size:14px; font-weight:600; color:var(--blue); }
+.frame { padding:.34in .7in .26in; }
+.logo { width:.8in; }
+h1 { font-size:52px; margin-top:.04in; }
+.sub { font-size:19px; }
+.pr { margin-top:.12in; padding:.07in 0; }
+ul { padding:.06in 0 0; min-height:0; }
+h2 { font-size:25px; }
+.pl { font-size:16.5px; }
+.d { font-size:17.5px; max-width:5.7in; hyphens:none; text-wrap:balance; }
+.salads::before { margin-bottom:.06in; }
