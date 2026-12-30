@@ -28,13 +28,12 @@ DAYS={
    ('Chicken with vegetables','Kurczak z warzywami'),('Creamy chicken with broccoli','Kurczak z brokułami w sosie śmietanowym'),('Pork loin in gravy','Schab w sosie'),('Beef stew','Gulasz wołowy'),
    ('Meatballs in tomato sauce','Pulpety w sosie pomidorowym'),('Kielbasa','Kiełbasa')],
   sides=[('Mashed potatoes','Ziemniaki puree'),('Vegetable rice','Ryż z warzywami'),('Broccoli','Brokuły')], deli=[]),
- 'wednesday-dec-30':dict(base='wednesday',date='December 30',compact=True,blintz_right=True,
+ 'wednesday-dec-30':dict(base='wednesday',date='December 30',compact=True,tight=True,
   golabki=[('Meat & rice','In tomato sauce · Z mięsem i ryżem')],
   mains=[('Chicken cutlet','Kotlet z kury'),('Fish cutlet','Filet z ryby smażony'),('Pork patty','Kotlet mielony'),
-   ('Chicken breast with spinach','Pierś ze szpinakiem'),('Chicken with vegetables','Kurczak z warzywami'),('Beef stew','Gulasz wołowy'),
-   ('Kielbasa with onions','Kiełbasa z cebulą')],
+   ('Chicken roll in spinach sauce','Roladka z kurczaka w sosie szpinakowym'),('Creamy chicken pasta with vegetables','Makaron z kurczakiem i warzywami'),('Chicken with vegetables','Kurczak z warzywami'),('Beef stew','Gulasz wołowy'),
+   ('Kielbasa with onions','Kiełbasa z cebulą'),('Kielbasa with vegetables','Kiełbasa z warzywami'),('Kielbasa stew','Gulasz z kiełbasą')],
   extras=[('Meat pastries','Paszteciki z mięsem'),('Croquettes','Krokiety')],
-  salads=SALADS+[('Pasta salad','Sałatka makaronowa')],
   sides=[('Mashed potatoes','Ziemniaki puree'),('Rice','Ryż'),('Broccoli','Brokuły')], deli=[]),
 }
 BLZ=None
@@ -46,7 +45,7 @@ def build(key,d):
     deli=('<p class="deli"><b>From the deli, by the pound:</b> '+' · '.join(f'{E(a)} <i>{E(b)}</i>' for a,b in d['deli'])+'</p>') if d['deli'] else ''
     global BLZ
     BLZ=f"""<section><h2>Blintzes <small>Naleśniki · 4.25 each</small></h2><ul>{li('Strawberry or sweet cheese','Z truskawkami lub z serem na słodko')}</ul></section>"""
-    body=f'''<div class="page{' compact' if d.get('compact') else ''}"><div class="inner">
+    body=f'''<div class="page{' compact' if d.get('compact') else ''}{' tight' if d.get('tight') else ''}"><div class="inner">
 <header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><p class="day">{day.title()}{(" · "+date) if date else ""}</p><h1>Hot bar</h1><p class="sub">Obiady na {PL[day]} · Polish home cooking</p></div><div class="perlb"><b>$10.95</b><span>per lb</span><em>mix &amp; match</em></div></header>
 <div class="two">
 <div>
@@ -54,7 +53,6 @@ def build(key,d):
 <section><h2>Stuffed cabbage <small>5.50 each</small></h2><p class="plh">Gołąbki</p><ul>
 {''.join(li(*x) for x in d.get('golabki',GOLABKI))}
 </ul></section>
-{(f'<section><h2>Savory pastries <small>Przekąski</small></h2><ul>'+''.join(li(*x) for x in d['extras'])+'</ul></section>') if d.get('extras') else ''}
 {'' if d.get('blintz_right') else BLZ}
 </div>
 <div>
@@ -64,6 +62,7 @@ def build(key,d):
 <section><h2>Pierogi <small>1.95 each</small></h2><ul class="inl">
 {''.join(li(*x) for x in PIEROGI if x[0] not in d.get('pierogi_skip',[]))}
 </ul></section>
+{(f'<section><h2>Savory pastries <small>Przekąski</small></h2><ul class="inl">'+''.join(li(*x) for x in d['extras'])+'</ul></section>') if d.get('extras') else ''}
 {BLZ if d.get('blintz_right') else ''}
 </div></div>
 </div><footer><span>Northside Bakery · 149 N 8th St, Brooklyn</span><span>While it lasts · Smacznego!</span></footer></div>'''
