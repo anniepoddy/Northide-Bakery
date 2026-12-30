@@ -2,7 +2,7 @@
 PRICE='10.95'
 LEAF='<svg viewBox="0 0 24 24" width="13" height="13"><path d="M20 3C9 3 4 9 4 15c0 2 .6 3.6 1.4 4.8L4 21.5l1.2 1L6.6 21C8 21.7 9.5 22 11 22c7 0 10-7 9-19zM8 18c2-5 5-8 9-10-3 3-5 6-6.5 10z" fill="currentColor"/></svg>'
 PLATES=[
- ('Polish Plate','Talerz polski','Sautéed kielbasa, pierogi and a stuffed cabbage roll with your choice of salad',('pick','Our top pick')),
+ ('Polish Plate','Talerz polski','Sautéed kielbasa, pierogi and a stuffed cabbage roll with your choice of salad',('pick','Our favorite')),
  ('Pierogi Sampler','Pierogi mieszane','Six assorted handmade pierogi with fried onions, sour cream and your choice of salad',None),
  ('Kielbasa & Pickle','Kiełbasa z ogórkiem','Sautéed kielbasa with onions, buttery mashed potatoes and house-made pickles',None),
  ('Cutlet Plate','Kotlet','Breaded chicken or fish cutlet with mashed potatoes or rice and your choice of salad',None),
