@@ -28,3 +28,8 @@ h2 { font-size:22px; line-height:1.1; }
 .dg { display:grid; grid-template-columns:1fr 1fr; gap:.3in; margin-top:.06in; }
 .dg .d { font-size:15.5px; }
 footer { margin-top:.14in; padding-top:.08in; border-top:1px solid var(--blue); font-variant:all-small-caps; letter-spacing:.14em; font-size:13px; font-weight:600; color:var(--blue); }
+.nm { position:relative; display:inline-block; }
+.note { position:absolute; left:100%; top:50%; transform:translateY(-50%); margin:0 0 0 14px; white-space:nowrap; font-family:"EB Garamond",serif; }
+.note.pick { font-size:13px; padding:3px 8px 5px; }
+.note.leaf { border:0; padding:0; font-size:14px; }
+.note.leaf { font-size:12.5px; letter-spacing:.11em; } .note.leaf svg { width:11px; height:11px; }
