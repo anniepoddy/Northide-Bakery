@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Wednesday hot bar · Northside Bakery</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..700,50&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<style>@page { size: letter; margin: 0; }
+:root { --red:#9A1B1F; --deep:#741417; --cream:#F3E6CF; --paper:#FBF6EC; --ink:#2B1D1E; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"EB Garamond",serif; color:var(--ink); background:#ddd; font-feature-settings:"onum"; }
+.page { width:8.5in; height:11in; background:var(--paper); position:relative; overflow:hidden; page-break-after:always; margin:0 auto; }
+.page:last-child { page-break-after:auto; }
+.inner { position:absolute; inset:.5in .6in .85in; }
+h1,h2,h3 { font-family:"Fraunces",serif; font-weight:600; font-variation-settings:"SOFT" 50; color:var(--red); letter-spacing:-.01em; }
+.top { display:flex; align-items:center; gap:.3in; }
+.top .logo { width:.85in; }
+.top h1 { font-size:48px; line-height:1; }
+.top .sub { font-style:italic; color:var(--red); font-size:19px; margin-top:6px; }
+.feats { display:grid; grid-template-columns:1fr 1fr; gap:.2in .3in; margin-top:.2in; }
+.feat img { width:100%; aspect-ratio:8/5; object-fit:cover; border-radius:4px; display:block; }
+.row { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+.feat .row { margin-top:9px; }
+.feat h3 { font-size:24px; }
+.pr { font-family:"Fraunces",serif; font-weight:600; font-variation-settings:"SOFT" 50; color:var(--red); font-size:19px; white-space:nowrap; font-feature-settings:"lnum"; }
+.feat .pr { font-size:21px; }
+.pl { font-style:italic; color:var(--red); font-size:16px; }
+.d { font-size:15.5px; line-height:1.3; margin-top:3px; }
+section { margin-top:.26in; }
+h2 { font-size:28px; margin-bottom:.08in; }
+h2 small { font-family:"EB Garamond",serif; font-style:italic; font-weight:400; font-size:18px; margin-left:6px; }
+.note { font-style:italic; font-size:15px; margin:-2px 0 8px; }
+.cols2 { display:grid; grid-template-columns:1fr 1fr; gap:.1in .35in; }
+.it { margin-bottom:7px; }
+.it .n { font-family:"Fraunces",serif; font-style:italic; font-weight:500; font-variation-settings:"SOFT" 50; font-size:18px; }
+.it .pl { font-size:15px; margin-top:-1px; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:.42in; }
+.two section:first-child { margin-top:0; }
+.byo { background:var(--red); color:var(--cream); border-radius:4px; padding:.2in .24in; margin-top:.26in; }
+.byo h3 { color:var(--cream); font-size:23px; }
+.byo .pl { color:var(--cream); opacity:.9; }
+.byo .big { font-family:"Fraunces",serif; font-weight:600; font-variation-settings:"SOFT" 50; font-size:40px; line-height:1.1; margin:6px 0 4px; font-feature-settings:"lnum"; }
+.byo .big span { font-size:19px; font-weight:400; }
+.byo p { font-size:16px; line-height:1.3; }
+.soupprice { display:flex; gap:22px; font-size:17px; margin-bottom:8px; }
+.soupprice b { font-family:"Fraunces",serif; color:var(--red); font-feature-settings:"lnum"; }
+.soupgrid { display:grid; grid-template-columns:1fr 1fr; gap:2px 14px; }
+.soupgrid p { font-size:16px; line-height:1.25; }
+.soupgrid .n { font-family:"Fraunces",serif; font-style:italic; font-weight:500; font-variation-settings:"SOFT" 50; font-size:16.5px; }
+.soupgrid .pl { font-size:14.5px; display:block; }
+.hours { margin-top:.26in; font-size:15.5px; line-height:1.4; border-top:1px solid rgba(154,27,31,.25); padding-top:10px; }
+.hours b { color:var(--red); }
+footer { position:absolute; left:0; right:0; bottom:0; height:.55in; background:var(--red); color:var(--cream); display:flex; align-items:center; justify-content:space-between; padding:0 .6in; font-variant:all-small-caps; letter-spacing:.12em; font-size:15px; font-weight:600; }
+.cols3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:.06in .28in; }
+.cols3 .d { font-size:14.5px; }
+.cols3 .it .n { font-size:17px; }
+.cols3 .pr { font-size:17px; }
+.tag { font-style:normal; font-variant:all-small-caps; letter-spacing:.08em; font-weight:600; font-size:15px; background:var(--red); color:var(--cream); padding:1px 8px 2px; border-radius:3px; margin-left:8px; }
+.feat .d { font-size:16px; }
+.perlb { margin-left:auto; background:var(--red); color:var(--cream); border-radius:50%; width:1.1in; height:1.1in; display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1; text-align:center; transform:rotate(-6deg); }
+.perlb b { font-family:"Fraunces",serif; font-weight:600; font-variation-settings:"SOFT" 50; font-size:27px; font-feature-settings:"lnum"; }
+.perlb span { font-size:17px; margin-top:3px; }
+.perlb em { font-variant:all-small-caps; font-style:normal; letter-spacing:.1em; font-weight:600; font-size:12.5px; margin-top:5px; }
+.top .logo { width:1in; }
+.day { font-variant:all-small-caps; letter-spacing:.18em; font-weight:600; color:var(--red); font-size:20px; }
+.top h1 { font-size:64px; }
+.perlb { width:1.25in; height:1.25in; }
+.perlb b { font-size:30px; }
+.strip { display:grid; grid-template-columns:repeat(4,1fr); gap:.12in; margin-top:.28in; }
+.strip img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:4px; display:block; }
+.two { margin-top:.1in; }
+ul { list-style:none; }
+ul li { padding:6px 0 7px; border-bottom:1px solid rgba(154,27,31,.16); }
+ul li:last-child { border-bottom:0; }
+li .n { font-family:"Fraunces",serif; font-style:italic; font-weight:500; font-variation-settings:"SOFT" 50; font-size:20px; display:block; line-height:1.15; }
+li .pl { font-style:italic; color:var(--red); font-size:16px; display:block; }
+li .row .n { display:inline; }
+li .pr { font-size:18px; }
+.byo h3 { font-size:22px; margin-bottom:4px; }
+ul.g2 { display:grid; grid-template-columns:1fr 1fr; column-gap:.2in; }
+ul.g2 li { border-bottom:1px solid rgba(154,27,31,.16); }
+ul.g2 li:nth-last-child(-n+2) { border-bottom:0; }
+ul.g2 .n { font-size:18px; }
+.two section { margin-top:.22in; }
+.strip { margin-top:.24in; }
+.two { margin-top:.45in; }
+.two section { margin-top:.34in; }
+ul li { padding:9px 0 10px; }
+li .n { font-size:23px; }
+li .pl { font-size:17.5px; }
+ul.g2 .n { font-size:21px; }
+ul.g2 .n { font-size:19.5px; }
+.two { margin-top:.3in; } ul li { padding:7px 0 8px; } .two section { margin-top:.28in; }
+ul.g2 li:nth-last-child(-n+2) { border-bottom:1px solid rgba(154,27,31,.16); }
+ul.g2 li:last-child { border-bottom:0; }
+ul.g2 li:nth-last-child(2):nth-child(even) { border-bottom:0; }
+.byo { margin-top:.4in; }
+ul.g2 + ul { margin-top:6px; border-top:1px solid rgba(154,27,31,.16); }
+.top h1 { font-size:56px; }
+.two { margin-top:.22in; }
+.two section { margin-top:.2in; }
+ul li { padding:5px 0 6px; }
+li .n { font-size:21px; }
+li .pl { font-size:16.5px; }
+ul.g2 .n { font-size:18px; }
+.note { margin-bottom:4px; }
+ul.inl li { display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+ul.inl .n { display:inline; font-size:19.5px; }
+ul.inl .pl { display:inline; }
+ul.inl .n, ul.inl .pl { white-space:nowrap; } ul.inl .pl { font-size:15.5px; }
+.plh { font-style:italic; color:var(--red); font-size:20px; margin:-6px 0 4px; }
+.two { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+ul.inl .n { font-size:18px; } ul.inl .pl { font-size:15px; }
+ul.inl li { gap:6px; } ul.inl .n { font-size:17.5px; }
+.top .logo { width:.85in; }
+.top h1 { font-size:50px; }
+.perlb { width:1.05in; height:1.05in; }
+.perlb b { font-size:25px; }
+.two { margin-top:.16in; }
+ul.g2 li, ul.g2 li:nth-last-child(-n+2), ul.g2 li:last-child { border-bottom:0 !important; }
+.deli { font-size:15.5px; line-height:1.35; margin-top:8px; } .deli b { color:var(--red); font-weight:600; } .deli i { color:var(--red); }
+.compact ul li { padding:3px 0 4px; }
+.compact .two section { margin-top:.16in; }
+.compact ul li { padding:2px 0 3px; }
+.compact .two > div:first-child li .n { font-size:20px; }
+.compact .two section { margin-top:.13in; }
+.compact .top h1 { font-size:46px; }
+.two { column-gap:.5in; }
+</style></head><body><div class="page compact"><div class="inner">
+<header class="top"><img class="logo" src="../../images/logo/logo-red.png" alt="Northside Bakery"><div><p class="day">Wednesday · December 30</p><h1>Hot bar</h1><p class="sub">Obiady na środę · Polish home cooking</p></div><div class="perlb"><b>$10.95</b><span>per lb</span><em>mix &amp; match</em></div></header>
+<div class="two">
+<div>
+<section><h2>Mains <small>Dania główne</small></h2><p class="note">Mix and match. We weigh it at the register.</p><ul><li><span class="n">Chicken cutlet</span><span class="pl">Kotlet z kury</span></li><li><span class="n">Fish cutlet</span><span class="pl">Filet z ryby smażony</span></li><li><span class="n">Pork patty</span><span class="pl">Kotlet mielony</span></li><li><span class="n">Chicken breast with spinach</span><span class="pl">Pierś ze szpinakiem</span></li><li><span class="n">Chicken with vegetables</span><span class="pl">Kurczak z warzywami</span></li><li><span class="n">Beef stew</span><span class="pl">Gulasz wołowy</span></li><li><span class="n">Kielbasa with onions</span><span class="pl">Kiełbasa z cebulą</span></li><li><span class="n">Hunter&#x27;s stew</span><span class="pl">Bigos · sauerkraut, cabbage &amp; pork</span></li></ul></section>
+<section><h2>Stuffed cabbage <small>5.50 each</small></h2><p class="plh">Gołąbki</p><ul>
+<li><span class="n">Meat &amp; rice</span><span class="pl">In tomato sauce · Z mięsem i ryżem</span></li>
+</ul></section>
+<section><h2>Savory pastries <small>Przekąski</small></h2><ul><li><span class="n">Meat pastries</span><span class="pl">Paszteciki z mięsem</span></li><li><span class="n">Croquettes</span><span class="pl">Krokiety</span></li></ul></section>
+
+</div>
+<div>
+<section><h2>Soup of the day <small>Zupa dnia</small></h2><div class="soupprice"><span>Medium 16 oz <b>4.50</b></span><span>Large 32 oz <b>8.75</b></span></div><ul class="g2"><li><span class="n">Mushroom soup</span><span class="pl">Grzybowa</span></li><li><span class="n">Sauerkraut soup</span><span class="pl">Kapuśniak</span></li></ul></section>
+<section><h2>Salads <small>Surówki</small></h2><ul class="g2"><li><span class="n">Beet salad</span><span class="pl">Buraczki</span></li><li><span class="n">Carrot salad</span><span class="pl">Surówka z marchewki</span></li><li><span class="n">Spring salad</span><span class="pl">Surówka wiosenna</span></li><li><span class="n">Coleslaw</span><span class="pl">Surówka z kapusty</span></li><li><span class="n">Sauerkraut salad</span><span class="pl">Kapusta kiszona</span></li><li><span class="n">Pasta salad</span><span class="pl">Sałatka makaronowa</span></li></ul></section>
+<section><h2>Sides <small>Dodatki</small></h2><ul class="g2"><li><span class="n">Mashed potatoes</span><span class="pl">Ziemniaki puree</span></li><li><span class="n">Rice</span><span class="pl">Ryż</span></li><li><span class="n">Broccoli</span><span class="pl">Brokuły</span></li></ul></section>
+<section><h2>Pierogi <small>1.95 each</small></h2><ul class="inl">
+<li><span class="n">Potato &amp; cheese</span><span class="pl">Ruskie</span></li><li><span class="n">Sauerkraut &amp; mushroom</span><span class="pl">Z kapustą i grzybami</span></li><li><span class="n">Meat</span><span class="pl">Z mięsem</span></li><li><span class="n">Spinach &amp; cheese</span><span class="pl">Ze szpinakiem i serem</span></li><li><span class="n">Blueberry</span><span class="pl">Z jagodami</span></li>
+</ul></section>
+<section><h2>Blintzes <small>Naleśniki · 4.25 each</small></h2><ul><li><span class="n">Strawberry or sweet cheese</span><span class="pl">Z truskawkami lub z serem na słodko</span></li></ul></section>
+</div></div>
+</div><footer><span>Northside Bakery · 149 N 8th St, Brooklyn</span><span>While it lasts · Smacznego!</span></footer></div></body></html>
