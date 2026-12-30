@@ -29,3 +29,7 @@ h2 { font-size:25px; }
 .pl { font-size:16.5px; }
 .d { font-size:17.5px; max-width:5.7in; hyphens:none; text-wrap:balance; }
 .salads::before { margin-bottom:.06in; }
+li.rec { border:1px solid var(--blue); padding:.12in .3in .14in; margin:0 .25in; position:relative; }
+.rl { font-variant:all-small-caps; letter-spacing:.16em; font-size:15px; font-weight:700; color:var(--cream); background:var(--blue); display:inline-block; padding:1px 12px 3px; margin:-.26in 0 .06in; }
+li.rec { padding:.24in .3in .16in; margin-top:.1in; }
+.rl { position:absolute; top:-12px; left:50%; transform:translateX(-50%); margin:0; white-space:nowrap; }
